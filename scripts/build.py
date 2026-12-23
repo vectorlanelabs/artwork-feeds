@@ -23,7 +23,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".cache"
 APP_UA = "okhttp/5.5.1"  # Aerial Views loads images with OkHttp's default agent
 TARGETS = {"japanese": 100, "winter": 100, "impressionism": 200, "landscapes": 200, "masterpieces": 200,
-           "seascapes": 150}
+           "seascapes": 150, "rijksmuseum": 200}
 MIN_LONG_SIDE = 2000  # pixels actually served (AIC caps public downloads at 1686)
 MAX_BYTES = 15_000_000
 Image.MAX_IMAGE_PIXELS = None
@@ -143,6 +143,8 @@ def score(c, collection):
         s += 3 * any(m in plain(c["artist"]) for m in LANDSCAPE_MASTERS)
     elif collection == "seascapes":
         s += 2 * bool(SEA.search(c["title"])) + artist_value(c, MASTERS) / 3
+    elif collection == "rijksmuseum":
+        s += artist_value(c, MASTERS) + 2 * bool(SEA.search(c["title"]) or WINTER.search(c["title"]))
     elif collection == "masterpieces":
         s += 2 * artist_value(c, MASTERS)
     else:
@@ -162,6 +164,12 @@ def eligible(c, collection):
         return False
     if c["source"] == "aic" and max(c["w"], c["h"]) < 3000:
         return False
+    if collection == "rijksmuseum":
+        # its own feed: anything that would suit the landscape, sea, winter or masters feeds
+        return (c["source"] == "rijksmuseum" and 1500 <= year <= 1930
+                and not re.search(r"still[ -]life|\bnude", f"{title} {tags}", re.I)
+                and bool(artist_value(c, MASTERS) >= 3 or SEA.search(title) or WINTER.search(title)
+                         or SCENE.search(title) and not NOT_SCENE.search(title)))
     if collection == "japanese":
         return is_japanese(c) and year <= 1955
     if collection == "winter":
@@ -198,6 +206,8 @@ def artist_cap(c, collection):
         return 7
     if collection == "seascapes":
         return 12
+    if collection == "rijksmuseum":
+        return 8
     return {5: 7, 4: 5, 3: 3}.get(artist_value(c, MASTERS), 2)
 
 

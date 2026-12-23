@@ -4,19 +4,32 @@ Free, ad-free, public-domain artwork feeds for the
 [Aerial Views](https://github.com/theothernt/AerialViews) Android TV screensaver,
 turning a television into a digital art display.
 
-Christian religious art and obvious nudity are deliberately left out of every feed.
+Christian religious art and obvious nudity are deliberately left out of the
+museum feeds. The Wallside feed is screened less carefully (see below).
 
 ## Feeds
 
 | Feed | Works | URL |
 |---|---|---|
-| Everything, deduplicated | 691 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/mixed.csv` |
+| Everything, deduplicated | 884 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/mixed.csv` |
 | Classical landscapes (1500–1900) | 200 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/landscapes.csv` |
 | Impressionism and its circle | 197 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/impressionism.csv` |
 | Notable paintings across movements | 174 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/masterpieces.csv` |
 | Seascapes and ships | 126 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/seascapes.csv` |
+| Rijksmuseum, Amsterdam | 193 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/rijksmuseum.csv` |
 | Japanese paintings and prints | 99 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/japanese.csv` |
 | Winter and snow | 43 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/winter.csv` |
+
+### Wallside feed (not part of `mixed.csv`)
+
+`https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/wallside.csv` has 364 works
+collected from [Wallside](https://thewallside.com). It differs from the feeds above:
+
+- The images are on Wallside's servers, not a museum's, and may stop loading.
+- Only titles were screened; the pictures have not been looked at.
+- Public-domain status has not been checked work by work.
+
+Collect it again with `python3 scripts/wallside.py --help` for the options.
 
 ## Set up Aerial Views
 
@@ -26,7 +39,8 @@ Institute of Chicago links and silently skip those works.
 1. Open Aerial Views settings, then **Sources → Custom feeds**.
 2. Turn on **Use custom feeds**.
 3. Select **Feed URLs** and enter one URL from the table. To use several, separate
-   them with commas. `mixed.csv` already contains all the others, so use it alone.
+   them with commas. `mixed.csv` already contains all the museum feeds, so there is
+   no need to add those alongside it.
 4. Wait for the "Validation successful" message with the photo count.
 
 Recommended for paintings, under the appearance settings:
@@ -40,7 +54,7 @@ Recommended for paintings, under the appearance settings:
 ## Limitations
 
 - **Winter has 43 works, not 100.** These are the snow and winter paintings that
-  passed the filters and review in the four sources.
+  passed the filters and review in the first four sources.
 - **Resolution varies.** Only some images are 3840 pixels wide or more. Art
   Institute of Chicago images are limited to 1686 pixels wide.
 - **Shapes vary.** Images are roughly landscape but not 16:9, so expect side or

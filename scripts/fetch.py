@@ -1,18 +1,24 @@
 #!/usr/bin/env python3
-"""Collect public-domain artwork candidates from four open-access museum sources.
+"""Collect public-domain artwork candidates from open-access museum sources.
 
 Writes .cache/candidates.json. Every record comes straight from museum metadata;
 nothing is invented. Re-runs reuse cached responses.
+
+    python3 scripts/fetch.py               # every source
+    python3 scripts/fetch.py rijksmuseum   # refresh one source, keep the rest
 """
 import concurrent.futures as cf
 import csv
 import hashlib
 import json
 import pathlib
+import re
+import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".cache"
@@ -238,10 +244,86 @@ def met():
     return out
 
 
+# ---------------------------------------------------------------- Rijksmuseum
+RDF = "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}"
+NS = {"rdf": RDF[1:-1], "dc": "http://purl.org/dc/elements/1.1/", "dcterms": "http://purl.org/dc/terms/",
+      "edm": "http://www.europeana.eu/schemas/edm/", "skos": "http://www.w3.org/2004/02/skos/core#"}
+
+
+def rijks_record(xml):
+    """One painting's EDM record, or None unless it is public domain with an English title."""
+    root = ET.fromstring(xml)
+
+    def english(node, tag):
+        return next((e.text for e in node.findall(tag, NS)
+                     if e.get("{http://www.w3.org/XML/1998/namespace}lang") == "en"), "")
+
+    def attr(path):
+        node = root.find(path, NS)
+        return "" if node is None else node.get(RDF + "resource", "")
+
+    work = root.find("edm:ProvidedCHO", NS)
+    image = attr(".//edm:isShownBy")
+    if work is None or "publicdomain" not in attr(".//edm:rights") or "/full/max/" not in image:
+        return None
+    title = english(work, "dc:title")
+    creator = attr("edm:ProvidedCHO/dc:creator")
+    agent = next((a for a in root.findall("edm:Agent", NS) if a.get(RDF + "about") == creator), None)
+    artist = ""
+    if agent is not None:
+        names = [e.text for e in agent.findall("skos:altLabel", NS) if "," not in e.text]
+        artist = english(agent, "skos:prefLabel") or (names[0] if names else
+                                                      agent.findtext("skos:prefLabel", "", NS))
+    date = english(work, "dcterms:created")
+    year = re.search(r"\d{4}", date)
+    size = re.search(r"height ([\d.]+) cm . width ([\d.]+) cm", english(work, "dcterms:extent"))
+    tags = [english(n, "skos:prefLabel").lower() for n in root if n.tag != f"{{{NS['edm']}}}Agent"]
+    # Iconclass 11 is Christianity and 7 is the Bible
+    if re.search(r'iconclass\.org/(11|7)', xml.decode("utf-8", "replace")):
+        tags.append("religious")
+    if not title:
+        return None
+    about = work.get(RDF + "about")
+    return record(
+        source="rijksmuseum", id=about.rsplit("/", 1)[-1], title=title, artist=artist, date=date,
+        year=int(year.group()) if year else None,
+        url=image.replace("/full/max/", "/full/%213840%2C3840/"), page=attr(".//edm:isShownAt"),
+        aspect=float(size[2]) / float(size[1]) if size and float(size[1]) else 0, tags=[t for t in tags if t])
+
+
+def rijksmuseum():
+    url = "https://data.rijksmuseum.nl/search/collection?type=painting&imageAvailable=true"
+    ids = []
+    while url:
+        d = get_json(url)
+        if not d:
+            break
+        ids += [i["id"].rsplit("/", 1)[-1] for i in d["orderedItems"]]
+        url = (d.get("next") or {}).get("id")
+    print("  rijksmuseum objects to read:", len(ids), flush=True)
+
+    def one(i):
+        url = f"https://data.rijksmuseum.nl/{i}?_profile=edm&_mediatype=application/rdf%2Bxml"
+        path = CACHE / "http" / (hashlib.sha1(url.encode()).hexdigest() + ".xml")
+        cached = path.exists()
+        data = fetch(url, path)
+        if not cached:
+            time.sleep(0.4)
+        return rijks_record(data) if data else None
+
+    with cf.ThreadPoolExecutor(4) as pool:
+        return [r for r in pool.map(one, ids) if r]
+
+
 if __name__ == "__main__":
     CACHE.mkdir(exist_ok=True)
+    sources = [nga, cleveland, aic, met, rijksmuseum]
     everything = []
-    for source in (nga, cleveland, aic, met):
+    if sys.argv[1:]:
+        sources = [s for s in sources if s.__name__ in sys.argv[1:]]
+        kept = json.loads((CACHE / "candidates.json").read_text())
+        everything = [c for c in kept if c["source"] not in sys.argv[1:]]
+    for source in sources:
         found = source()
         print(f"{source.__name__}: {len(found)} candidates", flush=True)
         everything += found

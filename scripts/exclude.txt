@@ -108,3 +108,43 @@ seascapes/cleveland:174043  # not a seascape, or mounted sketch
 seascapes/cleveland:136275  # not a seascape, or mounted sketch
 seascapes/aic:121377  # not a seascape, or mounted sketch
 seascapes/nga:126145  # not a seascape, or mounted sketch
+rijksmuseum:200108404
+rijksmuseum:200109711
+rijksmuseum:200110536
+rijksmuseum:20013270
+rijksmuseum:20029066
+rijksmuseum:200552425
+rijksmuseum:200672686
+wallside:0eae82c9d314f4ead71535172714e1809e86c00dfaead8e4b15fadc5c508b041.webp  # Fragole e mandorle (Fraises et amandes)
+wallside:15b01ad9fc85a38599e4b34f9e5b08c258ee795a0314e573f679b990dbb62565.webp  # Rosa
+wallside:189937e0f784dd8d4f97f1b94de9ecdd7824cf3324ac03035bc3d36d52aa1826.webp  # Rose (Roses)
+wallside:1d15609a5387b7df2a02b8d2c1f1d8400967a949156f05ab4ddc24dc60bf4472.webp  # Mele e uva in un cesto
+wallside:1d6b9e29a089f0ef1d4043d74d5bcb132debe5149a27161db9b37db1f4d11a56.webp  # Piatto con frutta e barattolo di conserve
+wallside:20383eb927b9b2087a1a0c5b3d85ce1ac98faddee4674057e13975766cd774b8.webp  # Iris
+wallside:3438661942c1b0d9cf8a0652ca2afbc1a59ab344dcc982b2f8366e56701bd17f.webp  # Natura morta con melone (Nature morte au melon)
+wallside:346db06b2c4af81740c76d4c94fbab29bc1706012264a3035c68a91780d56af3.webp  # Mela e pera (Pomme et poire)
+wallside:414e693928c63e39210419e32e35935c4437bfd0028312e90428deac698daee1.webp  # La torre Eiffel
+wallside:44f5f058330b922f3acafc6cc154c6f6bec031acea91ed1db4401d351a2ebce2.webp  # Rovina del monastero di Eldena
+wallside:457342b86033a19fd366d8db3b2ec838760b2f3e28a82a9dedd20397532f2da6.webp  # Natura morta in verde
+wallside:4e56b121bc0854d698ae7bf612ab6f3ca390d742dd2ecebf1d26921951700566.webp  # Piatto con frutta e vasetto di conserve (Assiette avec fruits et pot de conserves)
+wallside:6a54e3860f4c17147b11f1960bb9c795164c98d5df102cbc28a984fac83df8ca.webp  # Arance, banane e tazza da tè (Oranges, bananes et tasse de thé)
+wallside:7755c8a7687fb2fcfa28e9f25c69033a3d6d3a5a32bb075a28c6239e53499e19.webp  # Piatto di frutta su una sedia
+wallside:86cae9da6bb57e5c91010c4fa7efa5d894a24e426f5f8620b7309c499f0434cc.webp  # Bottiglia e frutta (Bouteille et fruits)
+wallside:8cdecf5319ae74d49fdb78e0736691caf3a501b6d98c655ceb46f9e4bd30ca39.webp  # Raggi di sole nei Monti Giganti
+wallside:930c0ef1ba533030f2b2ff8edb158887f8b3ac5daf7d54521f2ac31fb19a492b.webp  # Anemoni (Anémones)
+wallside:94cdf3891178c654f1433afafb42bd126aaa619965225cd7b577aef50e7a89e2.webp  # Vaso con garofani e altri fiori
+wallside:a0219ce969942fdb13756a9a63a4f9b3358d775d3e9caa8197536483084d4ec7.webp  # Astice su un ramo di prugno e di pino
+wallside:a2675a000bb1a7e74d586e876bf583b3e5087d79ff8ac87fe972d5bf5c712773.webp  # Mele e limoni su una tovaglia (Pommes et citrons sur une nappe)
+wallside:a58e449935cbd46006c1faba6acfbaa1c8135933f2291913fe24726e1452210c.webp  # Melograno e fichi (Grenade et figues)
+wallside:ac479a87bedbec9fc5e5c7b38e836d6e375597dea36d6eab8d259f77b12d4e6c.webp  # Papa Leone XII in visita allo studio di Thorvaldsen a Roma
+wallside:aea4095237b668bf2347e183cc88fd1287b24fe623e7fb25fc94db80d4f66a42.webp  # Cipolle
+wallside:b29d6086754ca832f83905a51c5570d3d6c6396fbc57164f8298119d571774e8.webp  # Bouquet di crisantemi e un ventaglio giapponese
+wallside:b6425d5ea7b133ddd21da8561280735f5a9e7ddc73e55b6b1de5d1fba00160ed.webp  # Ciotola, fichi e mele (Écuelle, figues et pommes)
+wallside:b896169c77106fc58d4d18515bd5639214065808fbe708d695c6d1f435c8ecb1.webp  # Pesche su un piatto
+wallside:c908e77b1043007f5e72e44b808cc7559b8201ebafe0799af997ea5744acec90.webp  # Fiori e una ciotola di frutta su un tavolo
+wallside:dc17ba54be7141fd696071f1388c948da1218118f3ef648c2a4c0106d0872881.webp  # Mele, arance e limoni (Pommes, oranges et citrons)
+wallside:dd975c4b55e6e584767948283692ed9f244b9ff37060e6609ba2692127e98ec4.webp  # Pesche e pere
+wallside:dfb57f9365b136eedaec60985d22eb1990b197df95f63bf3a9c707a24b0aa4ff.webp  # Zinnias and a Blue Dish with Lemons
+wallside:e55bcc697eeb9bf1623905b4be2a6d0ccce45c5d4b138bc0e2f771ab5061598e.webp  # Quattro pesche su un piatto (Quatre pêches sur une assiette)
+wallside:f08763c7c9678883ba8234b8e7b6212e65a2df840c61542de5f35f65b698406b.webp  # Melograni (Grenades)
+wallside:f3d6bc3455a7899be57482d321d8fb7b973442e699dad197f83a2834a6e00b20.webp  # Iris

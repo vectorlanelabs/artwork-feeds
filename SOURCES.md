@@ -1,6 +1,7 @@
 # Sources and licensing
 
-Every image is served directly by the museum that holds the work. This repository
+Apart from `wallside.csv`, every image is served directly by the museum that holds
+the work. This repository
 stores only links and captions. [`data/catalog.csv`](data/catalog.csv) lists, for
 every entry, the source, object ID, museum record page, image URL and pixel size.
 
@@ -10,6 +11,10 @@ every entry, the source, object ID, museum record page, image URL and pixel size
 | `cleveland` | Cleveland Museum of Art | [Open Access API](https://openaccess-api.clevelandart.org/); only records marked `CC0` | [CC0](https://www.clevelandart.org/open-access) |
 | `aic` | Art Institute of Chicago | [Public API](https://api.artic.edu/docs/) and IIIF; only `is_public_domain` works | [CC0 public domain images](https://www.artic.edu/open-access/open-access-images) |
 | `met` | The Metropolitan Museum of Art, New York | [Collection API](https://metmuseum.github.io/); only `isPublicDomain` works | [CC0 Open Access](https://www.metmuseum.org/about-the-met/policies-and-documents/open-access) |
+| `rijksmuseum` | Rijksmuseum, Amsterdam | [Data services](https://data.rijksmuseum.nl/); only records marked public domain | [Data policy](https://data.rijksmuseum.nl/policy/) |
+
+`wallside.csv` links to images hosted by [Wallside](https://thewallside.com). They are
+not covered by the museum terms above, and their rights have not been verified.
 
 Captions are built from each museum's title, artist and date fields. Where a museum
 names no artist, the caption says "Unknown artist". A long print series name is

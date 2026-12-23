@@ -12,7 +12,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
 def thumb(url):
-    return (url.replace("!3840%2C2160", "!400,400").replace("_print.jpg", "_web.jpg")
+    return (url.replace("!3840%2C2160", "!400,400").replace("%213840%2C3840", "%21400%2C400").replace("_print.jpg", "_web.jpg")
             .replace("/CRDImages/ep/original/", "/CRDImages/ep/web-large/")
             .replace("/original/", "/web-large/").replace("/full/1686,/", "/full/400,/"))
 
