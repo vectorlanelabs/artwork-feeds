@@ -67,6 +67,27 @@ Recommended for paintings, under the appearance settings:
 - The Met's API began refusing requests partway through sourcing, so fewer of its
   works were considered than planned.
 
+## Manage the feeds with the app (macOS)
+
+Set it up once:
+
+```bash
+python3 scripts/app.py --install
+```
+
+Then open **Artwork Feeds** from `~/Applications` or Spotlight. It opens in your
+browser and runs only on your computer. It lists every feed with its link. Star a
+work to add it to favorites, or press ✕ to remove it from every feed. **Add more
+from museums** refills a feed that has had works removed; new ones are outlined in
+green. They are published straight away, so look through them. Changes are
+committed and pushed a few seconds after you make them, and **Undo last change**
+reverses the latest one.
+
+The app keeps running after you close the tab. Use **Quit** to stop it. If you move
+this folder, run the install command again.
+
+The commands below do the same jobs without the app.
+
 ## Removing works you don't want
 
 ```bash

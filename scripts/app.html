@@ -1,0 +1,130 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Artwork Feeds</title>
+<style>
+body{font:14px system-ui;background:#111;color:#ddd;margin:0;display:grid;grid-template-columns:300px 1fr;height:100vh}
+nav{overflow:auto;border-right:1px solid #333;padding:12px}
+main{overflow:auto;padding:0 16px 16px}
+button,input{font:inherit;background:#222;color:#ddd;border:1px solid #444;border-radius:6px;padding:5px 10px}
+button{cursor:pointer}button:disabled{opacity:.4}
+.feed{padding:8px;border-radius:8px;cursor:pointer;margin-bottom:4px}
+.feed.on{background:#24344d}
+.feed b{display:flex;justify-content:space-between}
+.feed div{display:flex;gap:6px;align-items:center;margin-top:4px}
+.feed a{color:#8ab4f8;font-size:11px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;flex:1}
+.feed button{font-size:11px;padding:2px 6px}
+header{position:sticky;top:0;background:#111;padding:12px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;z-index:1}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+figure{margin:0;position:relative}
+figure.new{outline:3px solid #4c8}
+img{width:100%;height:170px;object-fit:contain;background:#000;cursor:zoom-in}
+figure button{position:absolute;top:6px;background:#000b}
+.star{left:6px}.star.on{color:#fb3}.remove{right:6px}
+#status{color:#999;margin-top:12px;font-size:12px}
+</style>
+<nav>
+  <div id="feeds"></div>
+  <button id="sync">Sync now</button> <button id="undo">Undo last change</button> <button id="quit">Quit</button>
+  <div id="status"></div>
+</nav>
+<main>
+  <header>
+    <strong id="title"></strong>
+    <input id="search" type="search" placeholder="Search titles and artists">
+    <button id="topup">Add more from museums</button>
+    <span id="job"></span>
+  </header>
+  <div id="grid"></div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let state = {feeds: []}, current = 'mixed', works = [], busy = false;
+
+const el = (tag, props = {}, ...children) => {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+};
+
+async function post(path, body = {}) {
+  const r = await fetch('/api/' + path, {method: 'POST', headers: {'X-Token': '__TOKEN__'}, body: JSON.stringify(body)});
+  if (r.status === 403) return location.reload();   // the app was restarted
+  show(await r.json());
+}
+
+function show(next) {
+  const finished = busy && !next.busy;
+  state = next;
+  busy = !!next.busy;
+  $('status').textContent = state.sync;
+  $('job').textContent = state.job || '';
+  $('feeds').replaceChildren(...state.feeds.map(f => {
+    const copy = el('button', {textContent: 'Copy link'});
+    copy.onclick = e => { e.stopPropagation(); navigator.clipboard.writeText(f.link); copy.textContent = 'Copied'; };
+    const link = el('a', {href: f.link, target: '_blank', textContent: f.link.replace('https://raw.githubusercontent.com/', ''), title: f.link});
+    link.onclick = e => e.stopPropagation();
+    const card = el('div', {className: 'feed' + (f.id === current ? ' on' : '')},
+      el('b', {}, el('span', {textContent: f.name}), el('span', {textContent: f.count})), el('div', {}, link, copy));
+    card.onclick = () => open(f.id);
+    return card;
+  }));
+  const feed = state.feeds.find(f => f.id === current);
+  if (feed) {
+    $('title').textContent = `${feed.name} (${feed.count})`;
+    $('topup').hidden = !feed.target;
+    $('topup').disabled = busy || feed.count >= feed.target;
+    $('topup').title = feed.count >= feed.target ? 'This feed is full' : `Fill back up to ${feed.target}`;
+  }
+  if (finished) load();
+}
+
+function draw() {
+  const q = $('search').value.toLowerCase(), fresh = new Set(state.new || []);
+  const list = works.filter(w => w.caption.toLowerCase().includes(q))
+    .sort((a, b) => fresh.has(b.url) - fresh.has(a.url));
+  $('grid').replaceChildren(...list.map(w => {
+    const img = el('img', {loading: 'lazy', src: w.thumb});
+    img.onclick = () => window.open(w.url);
+    const star = el('button', {className: 'star' + (w.favorite ? ' on' : ''), textContent: w.favorite ? '★' : '☆', title: 'Favorite'});
+    star.onclick = async () => {
+      w.favorite = !w.favorite;
+      await post('favorite', {url: w.url, on: w.favorite});
+      if (current === 'favorites') await load(); else draw();
+    };
+    const card = el('figure', {className: fresh.has(w.url) ? 'new' : ''}, img, star);
+    if (current !== 'favorites') {
+      const remove = el('button', {className: 'remove', textContent: '✕', title: 'Remove from every feed'});
+      remove.onclick = async () => {
+        if (!confirm(`Remove from every feed?\n\n${w.caption}`)) return;
+        await post('remove', {url: w.url});
+        works = works.filter(x => x !== w);
+        draw();
+      };
+      card.append(remove);
+    }
+    card.append(el('figcaption', {textContent: w.caption}));
+    return card;
+  }));
+}
+
+async function load() {
+  const id = current, data = await (await fetch('/api/feed/' + id)).json();
+  if (id === current) { works = data; draw(); }
+}
+
+async function refresh() {
+  try { show(await (await fetch('/api/state')).json()); }
+  catch { $('status').textContent = 'The app has stopped. Open it again.'; }
+}
+
+function open(id) { current = id; $('search').value = ''; $('grid').replaceChildren(); show(state); load(); }
+
+$('search').oninput = draw;
+$('sync').onclick = () => post('sync');
+$('undo').onclick = async () => { if (confirm('Undo the last change made in this app?')) { await post('undo'); load(); } };
+$('topup').onclick = () => post('topup', {feed: current});
+$('quit').onclick = async () => { await post('quit'); document.body.textContent = 'Artwork Feeds has closed. You can close this tab.'; };
+refresh().then(load);
+setInterval(refresh, 3000);
+</script>
