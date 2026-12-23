@@ -78,6 +78,16 @@ command**, and run it. It removes those works from every feed and records them i
 `scripts/exclude.txt`. Then commit and push. GitHub may cache the old file for
 about five minutes, and Aerial Views may need its media cache refreshed.
 
+## Your own favorites
+
+```bash
+python3 scripts/favorites.py
+```
+
+Click the works you love, press **Copy command** and run it. That writes
+`favorites.csv`. Commit and push it, and add this as a feed:
+`https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/favorites.csv`
+
 ## Regenerating
 
 Requires Python 3 and Pillow (`pip install -r requirements.txt`).
