@@ -318,10 +318,12 @@ def install():
         "CFBundleExecutable": "run", "CFBundlePackageType": "APPL", "LSUIElement": True}))
     run = app / "MacOS" / "run"
     # apps started from Finder get a minimal PATH, so keep the one that works now
+    # The launcher must exit at once: macOS cannot "reopen" a running shell script, and
+    # reports the app as not open. The server carries on in the background.
     run.write_text(f"""#!/bin/sh
 export PATH={shlex.quote(os.environ["PATH"])}
 mkdir -p "$HOME/Library/Logs"
-exec {shlex.quote(sys.executable)} {shlex.quote(str(ROOT / "scripts" / "app.py"))} >>"$HOME/Library/Logs/artwork-feeds.log" 2>&1
+nohup {shlex.quote(sys.executable)} {shlex.quote(str(ROOT / "scripts" / "app.py"))} >>"$HOME/Library/Logs/artwork-feeds.log" 2>&1 &
 """)
     run.chmod(0o755)
     print("Installed", app.parent)
