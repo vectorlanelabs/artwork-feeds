@@ -1,0 +1,279 @@
+{
+ "photos": [
+  {
+   "url-1080": "https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/images/van-gogh-sunflowers.jpg",
+   "url-4K": "https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/images/van-gogh-sunflowers.jpg",
+   "title": "Sunflowers — Vincent van Gogh, 1888"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/1d3a275d-45dd-6026-b6ed-d7d8df417a3d/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/1d3a275d-45dd-6026-b6ed-d7d8df417a3d/full/1686,/0/default.jpg",
+   "title": "A Peasant Woman Digging in Front of Her Cottage — Vincent van Gogh, c. 1885"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_print.jpg",
+   "title": "Adeline Ravoux — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP130999.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP130999.jpg",
+   "title": "Cypresses — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/51c369a2-cc20-43f6-8262-25877c4377eb/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/51c369a2-cc20-43f6-8262-25877c4377eb/full/!3840%2C2160/0/default.jpg",
+   "title": "Farmhouse in Provence — Vincent van Gogh, 1888"
+  },
+  {
+   "url-1080": "https://iiif.micr.io/egrgo/full/%213840%2C3840/0/default.jpg",
+   "url-4K": "https://iiif.micr.io/egrgo/full/%213840%2C3840/0/default.jpg",
+   "title": "Farming Village at Twilight — Vincent van Gogh, 1884"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP124808.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP124808.jpg",
+   "title": "First Steps, after Millet — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/5512cee9-6d00-d01b-b0be-ac7843cc8f76/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/5512cee9-6d00-d01b-b0be-ac7843cc8f76/full/1686,/0/default.jpg",
+   "title": "Fishing in Spring, the Pont de Clichy (Asnières) — Vincent van Gogh, 1887"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/de9ed4a3-3aed-4e56-b4c0-8c64a6ca4cc5/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/de9ed4a3-3aed-4e56-b4c0-8c64a6ca4cc5/full/!3840%2C2160/0/default.jpg",
+   "title": "Flower Beds in Holland — Vincent van Gogh, c. 1883"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/6d6753b3-c1ef-494c-9dc3-244e8982c867/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/6d6753b3-c1ef-494c-9dc3-244e8982c867/full/!3840%2C2160/0/default.jpg",
+   "title": "Girl in White — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/b479275a-4f8a-4702-83c2-9dcc4cbe60ce/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/b479275a-4f8a-4702-83c2-9dcc4cbe60ce/full/!3840%2C2160/0/default.jpg",
+   "title": "Green Wheat Fields, Auvers — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT1396.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT1396.jpg",
+   "title": "L'Arlésienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848–1911) — Vincent van Gogh, 1888–89"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/a2e6da57-3cd1-4235-b20e-95dcaefed6c8/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/a2e6da57-3cd1-4235-b20e-95dcaefed6c8/full/!3840%2C2160/0/default.jpg",
+   "title": "La Mousmé — Vincent van Gogh, 1888"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/6f3ca8b9-fef6-edfc-a71c-3e7b471d5f6c/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/6f3ca8b9-fef6-edfc-a71c-3e7b471d5f6c/full/1686,/0/default.jpg",
+   "title": "Madame Roulin Rocking the Cradle (La berceuse) — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT1946.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT1946.jpg",
+   "title": "Olive Trees — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT2163.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT2163.jpg",
+   "title": "Peasant Woman Cooking by a Fireplace — Vincent van Gogh, 1885"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/c78b52c9-ca48-4e92-8a82-0efec04599f2/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/c78b52c9-ca48-4e92-8a82-0efec04599f2/full/!3840%2C2160/0/default.jpg",
+   "title": "Roulin's Baby — Vincent van Gogh, 1888"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/54ee6643-e0f9-4b92-a1d2-441e5108724d/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/54ee6643-e0f9-4b92-a1d2-441e5108724d/full/!3840%2C2160/0/default.jpg",
+   "title": "Self-Portrait — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/47c5bcb8-62ef-e5d7-55e7-f5121f409a30/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/47c5bcb8-62ef-e5d7-55e7-f5121f409a30/full/1686,/0/default.jpg",
+   "title": "Self-Portrait — Vincent van Gogh, 1887"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT1502_cropped2.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT1502_cropped2.jpg",
+   "title": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler) — Vincent van Gogh, 1887"
+  },
+  {
+   "url-1080": "https://iiif.micr.io/bTpft/full/%213840%2C3840/0/default.jpg",
+   "url-4K": "https://iiif.micr.io/bTpft/full/%213840%2C3840/0/default.jpg",
+   "title": "Self-portrait — Vincent van Gogh, 1887"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-41223-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-41223-001.jpg",
+   "title": "Sunflowers — Vincent van Gogh, 1887"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/a971fad5-a24d-9985-03fb-1f17db9a9d74/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/a971fad5-a24d-9985-03fb-1f17db9a9d74/full/1686,/0/default.jpg",
+   "title": "Terrace and Observation Deck at the Moulin de Blute-Fin, Montmartre — Vincent van Gogh, Early 1887"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/1686,/0/default.jpg",
+   "title": "The Bedroom — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/107958b1-8367-df7c-be17-bb3a076479d8/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/107958b1-8367-df7c-be17-bb3a076479d8/full/1686,/0/default.jpg",
+   "title": "The Drinkers — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-045.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-045.jpg",
+   "title": "The Flowering Orchard — Vincent van Gogh, 1888"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1947.209/1947.209_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1947.209/1947.209_print.jpg",
+   "title": "The Large Plane Trees (Road Menders at Saint-Rémy) — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/f07617e8-43ad-4954-8223-4b40dce37061/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/f07617e8-43ad-4954-8223-4b40dce37061/full/!3840%2C2160/0/default.jpg",
+   "title": "The Olive Orchard — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/fa5aaa98-8095-07d6-3b7d-3dfccc518191/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/fa5aaa98-8095-07d6-3b7d-3dfccc518191/full/1686,/0/default.jpg",
+   "title": "The Poet's Garden — Vincent van Gogh, 1888"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT1503.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT1503.jpg",
+   "title": "The Potato Peeler (reverse: Self-Portrait with a Straw Hat) — Vincent van Gogh, 1885"
+  },
+  {
+   "url-1080": "https://iiif.micr.io/PMnLE/full/%213840%2C3840/0/default.jpg",
+   "url-4K": "https://iiif.micr.io/PMnLE/full/%213840%2C3840/0/default.jpg",
+   "title": "The Singel near the Lutheran Church in Amsterdam — Vincent van Gogh, 1885"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1958.32/1958.32_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1958.32/1958.32_print.jpg",
+   "title": "Two Poplars in the Alpilles near Saint-Rémy — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://iiif.micr.io/aOMot/full/%213840%2C3840/0/default.jpg",
+   "url-4K": "https://iiif.micr.io/aOMot/full/%213840%2C3840/0/default.jpg",
+   "title": "Wheatfield — Vincent van Gogh, 1888"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-17161-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-17161-001.jpg",
+   "title": "Women Picking Olives — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/45712d0952a8125653be8945bc0c7650f7fe430d04896b5a36567f79c61eea75.webp",
+   "url-4K": "https://media.thewallside.com/original/45712d0952a8125653be8945bc0c7650f7fe430d04896b5a36567f79c61eea75.webp",
+   "title": "Almond Blossom — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/94b27691a122ca0419780ce117b538b2aa6b2b76fc9d378854c37ca069ceaea5.webp",
+   "url-4K": "https://media.thewallside.com/original/94b27691a122ca0419780ce117b538b2aa6b2b76fc9d378854c37ca069ceaea5.webp",
+   "title": "Langlois Bridge at Arles — Vincent van Gogh, 1888"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/f494d5023cc7ce2c35778bdef543eb9b22c74dbc3fb03121190a383a6b78a013.webp",
+   "url-4K": "https://media.thewallside.com/original/f494d5023cc7ce2c35778bdef543eb9b22c74dbc3fb03121190a383a6b78a013.webp",
+   "title": "The Starry Night — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/c508120db8366ed5ec79a85150bb46668e51d49b759e0d6cb48b5bd99f5fe90e.webp",
+   "url-4K": "https://media.thewallside.com/original/c508120db8366ed5ec79a85150bb46668e51d49b759e0d6cb48b5bd99f5fe90e.webp",
+   "title": "The Woodcutter (after Millet) — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/7213126362595f0615530337bdfafdfa1154982fd5f01b9ab49e8202cb5f7b26.webp",
+   "url-4K": "https://media.thewallside.com/original/7213126362595f0615530337bdfafdfa1154982fd5f01b9ab49e8202cb5f7b26.webp",
+   "title": "Courtesan (after Eisen) — Vincent van Gogh, 1887"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/658e85417e81299d03f4567f42adbb47428b67f224782957803ba477b339192f.webp",
+   "url-4K": "https://media.thewallside.com/original/658e85417e81299d03f4567f42adbb47428b67f224782957803ba477b339192f.webp",
+   "title": "Meadow with yellow flowers — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/274fa95101006e37a414525c48b1f995919e406ac8533bd5fe5c4b661f7b5ff4.webp",
+   "url-4K": "https://media.thewallside.com/original/274fa95101006e37a414525c48b1f995919e406ac8533bd5fe5c4b661f7b5ff4.webp",
+   "title": "Field with Wheat Stacks — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/7bc10b432759cde91f5cf3d4e2e50f4a1a78741e5c2542c5909efb25b9ee3bc5.webp",
+   "url-4K": "https://media.thewallside.com/original/7bc10b432759cde91f5cf3d4e2e50f4a1a78741e5c2542c5909efb25b9ee3bc5.webp",
+   "title": "Sheaves of Wheat — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/bce3bb70e1bde2f83ac88d7469cf3b6c83fd510a0bafeaad3e739c3d3581850b.webp",
+   "url-4K": "https://media.thewallside.com/original/bce3bb70e1bde2f83ac88d7469cf3b6c83fd510a0bafeaad3e739c3d3581850b.webp",
+   "title": "Montmartre: mills and vegetable gardens — Vincent van Gogh, 1887"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/879564eaf3f3328f6ed87fa152b89958e9bcc41da68e087e6e1e8aeb10ec5e85.webp",
+   "url-4K": "https://media.thewallside.com/original/879564eaf3f3328f6ed87fa152b89958e9bcc41da68e087e6e1e8aeb10ec5e85.webp",
+   "title": "Bleaching Ground at Scheveningen — Vincent van Gogh, 1882"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/6d10a4bf72243c22426ae2e80d197db8b063997a269b037d899abe859eaf6e9d.webp",
+   "url-4K": "https://media.thewallside.com/original/6d10a4bf72243c22426ae2e80d197db8b063997a269b037d899abe859eaf6e9d.webp",
+   "title": "The Hill of Montmartre — Vincent van Gogh, 1886"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/6c5424493801cd8391b3f54e3fc67427504ff37fd1ad6bd8691cc756485f9a4e.webp",
+   "url-4K": "https://media.thewallside.com/original/6c5424493801cd8391b3f54e3fc67427504ff37fd1ad6bd8691cc756485f9a4e.webp",
+   "title": "Impasse des Deux Frères — Vincent van Gogh, 1887"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/96c8757b2e7323e78ea53815eeefff11a5220347bcf196d758147c9565435830.webp",
+   "url-4K": "https://media.thewallside.com/original/96c8757b2e7323e78ea53815eeefff11a5220347bcf196d758147c9565435830.webp",
+   "title": "View of Paris from Montmartre — Vincent van Gogh, 1886"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/f4ba09079742eab6808aff061ac12431ac5cc479b05c131f21be07fe22ae3c8b.webp",
+   "url-4K": "https://media.thewallside.com/original/f4ba09079742eab6808aff061ac12431ac5cc479b05c131f21be07fe22ae3c8b.webp",
+   "title": "Wheatfield under Thunderclouds — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/a22554848ddaa0100ed5bfed2e72182351afadf47a470135ecad79e56f1e6b35.webp",
+   "url-4K": "https://media.thewallside.com/original/a22554848ddaa0100ed5bfed2e72182351afadf47a470135ecad79e56f1e6b35.webp",
+   "title": "The Plain of Auvers — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/0d831674254c0ac5f18b760867e0cecf0fcb338f1efc5eadd28d12ae0c2ae5b2.webp",
+   "url-4K": "https://media.thewallside.com/original/0d831674254c0ac5f18b760867e0cecf0fcb338f1efc5eadd28d12ae0c2ae5b2.webp",
+   "title": "Undergrowth with Two Figures — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/9257c8cde759e0ca992b50930dff7a1c0c3863cd7017388ed192a0cbe12a090b.webp",
+   "url-4K": "https://media.thewallside.com/original/9257c8cde759e0ca992b50930dff7a1c0c3863cd7017388ed192a0cbe12a090b.webp",
+   "title": "Field with Poppies — Vincent van Gogh, 1888"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/237f4091d2c9f48bed359d09d3a4a43f2da9d19d628e0458cb21cbdab892fcb1.webp",
+   "url-4K": "https://media.thewallside.com/original/237f4091d2c9f48bed359d09d3a4a43f2da9d19d628e0458cb21cbdab892fcb1.webp",
+   "title": "Wheatfield with Crows — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/5d421b1098060921304ce2c991ca5c978e32a1c7f99577676451d31e34bafa93.webp",
+   "url-4K": "https://media.thewallside.com/original/5d421b1098060921304ce2c991ca5c978e32a1c7f99577676451d31e34bafa93.webp",
+   "title": "Tree Roots — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/2c1fdb18c0a196dcb2acf4f0d75f0f76e144fd6db867ff5292d06bf6d4b1b6f8.webp",
+   "url-4K": "https://media.thewallside.com/original/2c1fdb18c0a196dcb2acf4f0d75f0f76e144fd6db867ff5292d06bf6d4b1b6f8.webp",
+   "title": "Bank of the Seine — Vincent van Gogh, 1887"
+  },
+  {
+   "url-1080": "https://media.thewallside.com/original/961cd9d1f943f808ce0b0b97cf88b690d325e2ccd70f44f3f17552e584b2e250.webp",
+   "url-4K": "https://media.thewallside.com/original/961cd9d1f943f808ce0b0b97cf88b690d325e2ccd70f44f3f17552e584b2e250.webp",
+   "title": "Landscape at Twilight — Vincent van Gogh, 1890"
+  }
+ ]
+}

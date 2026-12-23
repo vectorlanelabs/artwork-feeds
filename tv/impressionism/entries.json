@@ -1,0 +1,979 @@
+{
+ "photos": [
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/a38e2828-ec6f-ece1-a30f-70243449197b/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/a38e2828-ec6f-ece1-a30f-70243449197b/full/1686,/0/default.jpg",
+   "title": "Stacks of Wheat (End of Summer) — Claude Monet, 1890–91"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/95be2572-b53d-8e7b-abc9-10eb48d4fa5d/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/95be2572-b53d-8e7b-abc9-10eb48d4fa5d/full/1686,/0/default.jpg",
+   "title": "The Beach at Sainte-Adresse — Claude Monet, 1867"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/0cbe27e8-2fec-3445-bc48-ce40a8f2dc25/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/0cbe27e8-2fec-3445-bc48-ce40a8f2dc25/full/1686,/0/default.jpg",
+   "title": "Fish (Still Life) — Édouard Manet, 1864"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/78c80988-6524-cec7-c661-a4c0a706d06f/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/78c80988-6524-cec7-c661-a4c0a706d06f/full/1686,/0/default.jpg",
+   "title": "Woman at Her Toilette — Berthe Morisot, 1875–80"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/f8fd76e9-c396-5678-36ed-6a348c904d27/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/f8fd76e9-c396-5678-36ed-6a348c904d27/full/1686,/0/default.jpg",
+   "title": "Paris Street; Rainy Day — Gustave Caillebotte, 1877"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-25466-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-25466-001.jpg",
+   "title": "Boating — Edouard Manet, 1874"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-25460-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-25460-001.jpg",
+   "title": "A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon?) — Edgar Degas, 1865"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/72a76270-d6f4-e744-d47b-307873a8e8ff/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/72a76270-d6f4-e744-d47b-307873a8e8ff/full/1686,/0/default.jpg",
+   "title": "A City Park — William Merritt Chase, c. 1887"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-35674-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-35674-001.jpg",
+   "title": "Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848–1904) and Her Children, Georgette-Berthe (1872–1945) and Paul-Emile-Charles (1875–1895) — Auguste Renoir, 1878"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/3ae75415-0551-ae17-c478-3b8687a6f246/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/3ae75415-0551-ae17-c478-3b8687a6f246/full/1686,/0/default.jpg",
+   "title": "Icebound — John Henry Twachtman, c. 1889"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/a7858589-5528-4273-bb1a-638c6a3caca7/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/a7858589-5528-4273-bb1a-638c6a3caca7/full/!3840%2C2160/0/default.jpg",
+   "title": "Waterloo Bridge, London, at Dusk — Claude Monet, 1904"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/5f0f2f71-1428-4fc7-a951-0fab4fe39ffd/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/5f0f2f71-1428-4fc7-a951-0fab4fe39ffd/full/!3840%2C2160/0/default.jpg",
+   "title": "Waterloo Bridge, Gray Day — Claude Monet, 1903"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/31a2c319-1d47-4119-82c1-dbe8f9ed2e58/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/31a2c319-1d47-4119-82c1-dbe8f9ed2e58/full/!3840%2C2160/0/default.jpg",
+   "title": "Cliffs at Pourville — Claude Monet, 1882"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/f2b37bef-9caf-4f86-a6a2-72c5773e9267/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/f2b37bef-9caf-4f86-a6a2-72c5773e9267/full/!3840%2C2160/0/default.jpg",
+   "title": "Still Life with Bottle, Carafe, Bread, and Wine — Claude Monet, c. 1862/1863"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/579777b9-33fb-493e-8e2c-89b972019854/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/579777b9-33fb-493e-8e2c-89b972019854/full/!3840%2C2160/0/default.jpg",
+   "title": "Sainte-Adresse — Claude Monet, 1867"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/e5c0853d-e3ac-49c2-884e-c0ac3b0af597/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/e5c0853d-e3ac-49c2-884e-c0ac3b0af597/full/!3840%2C2160/0/default.jpg",
+   "title": "Waterloo Bridge, London, at Sunset — Claude Monet, 1904"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/6f169290-6717-4c01-9767-2f675230718d/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/6f169290-6717-4c01-9767-2f675230718d/full/!3840%2C2160/0/default.jpg",
+   "title": "Peaches on a Plate — Auguste Renoir, 1902/1905"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/5dd2009f-7782-43d8-9892-be5733d8f43b/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/5dd2009f-7782-43d8-9892-be5733d8f43b/full/!3840%2C2160/0/default.jpg",
+   "title": "Banks of the Seine, Vétheuil — Claude Monet, 1880"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/b4419dc5-cea3-4a69-9c48-60a896901ca1/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/b4419dc5-cea3-4a69-9c48-60a896901ca1/full/!3840%2C2160/0/default.jpg",
+   "title": "Charing Cross Bridge, London — Camille Pissarro, 1890"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/4196f97b-1edb-4fae-aa9f-882afe35978b/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/4196f97b-1edb-4fae-aa9f-882afe35978b/full/!3840%2C2160/0/default.jpg",
+   "title": "The Artist's Garden in Argenteuil (A Corner of the Garden with Dahlias) — Claude Monet, 1873"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/7372b15a-3830-43bf-8c41-4836619312b7/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/7372b15a-3830-43bf-8c41-4836619312b7/full/!3840%2C2160/0/default.jpg",
+   "title": "The Bridge at Argenteuil — Claude Monet, 1874"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/823405e0-599f-4fd8-ae71-4d901edc36b0/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/823405e0-599f-4fd8-ae71-4d901edc36b0/full/!3840%2C2160/0/default.jpg",
+   "title": "Bridge at Argenteuil on a Gray Day — Claude Monet, c. 1876"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/f339a180-c87a-446b-8605-060f7b53f1a3/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/f339a180-c87a-446b-8605-060f7b53f1a3/full/!3840%2C2160/0/default.jpg",
+   "title": "Palazzo da Mula, Venice — Claude Monet, 1908"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_print.jpg",
+   "title": "Gardener's House at Antibes — Claude Monet, 1888"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/c6780a7f-2720-433c-9562-552c996c6d04/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/c6780a7f-2720-433c-9562-552c996c6d04/full/!3840%2C2160/0/default.jpg",
+   "title": "Argenteuil — Claude Monet, c. 1872"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/23a7bb39-d6da-4cf4-8961-7e743fd39aba/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/23a7bb39-d6da-4cf4-8961-7e743fd39aba/full/!3840%2C2160/0/default.jpg",
+   "title": "Interior, after Dinner — Claude Monet, 1868/1869"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/fdfa01c4-7334-4a34-a1fa-64429773e96e/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/fdfa01c4-7334-4a34-a1fa-64429773e96e/full/!3840%2C2160/0/default.jpg",
+   "title": "Two Women Chatting by the Sea, St. Thomas — Camille Pissarro, 1856"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1990.7/1990.7_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1990.7/1990.7_print.jpg",
+   "title": "The Lock at Pontoise — Camille Pissarro, 1872"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/30176908-83b2-4f53-9e84-1af98c8db759/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/30176908-83b2-4f53-9e84-1af98c8db759/full/!3840%2C2160/0/default.jpg",
+   "title": "Landscape, Ile-de-France — Camille Pissarro, 1873"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1947.196/1947.196_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1947.196/1947.196_print.jpg",
+   "title": "Low Tide at Pourville, near Dieppe, 1882 — Claude Monet, 1882"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/dcde3408-0a60-4a75-9ff7-d4b86aa888f1/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/dcde3408-0a60-4a75-9ff7-d4b86aa888f1/full/!3840%2C2160/0/default.jpg",
+   "title": "At the Races — Edouard Manet, c. 1875"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/36bd94fc-291f-43cb-9fd4-7b391fe3f0e5/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/36bd94fc-291f-43cb-9fd4-7b391fe3f0e5/full/!3840%2C2160/0/default.jpg",
+   "title": "Morning Haze — Claude Monet, 1888"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/e5440a1c-a636-4f4f-a149-18c8bc6626b7/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/e5440a1c-a636-4f4f-a149-18c8bc6626b7/full/!3840%2C2160/0/default.jpg",
+   "title": "The Loge — Edgar Degas, c. 1883"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/c986c2b3-cb9f-4c57-a888-217eedc8330a/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/c986c2b3-cb9f-4c57-a888-217eedc8330a/full/!3840%2C2160/0/default.jpg",
+   "title": "Landscape at Vétheuil — Auguste Renoir, c. 1890"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/827d02ef-6765-9728-c07e-52ad22b73fd3/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/827d02ef-6765-9728-c07e-52ad22b73fd3/full/1686,/0/default.jpg",
+   "title": "Waterloo Bridge, Sunlight Effect — Claude Monet, 1903"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/7a23ad22-2044-6d7d-6315-9b101dadc559/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/7a23ad22-2044-6d7d-6315-9b101dadc559/full/1686,/0/default.jpg",
+   "title": "Water Lily Pond — Claude Monet, 1917–19"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/be0d3e50-a600-6f33-ea8f-16a34d892442/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/be0d3e50-a600-6f33-ea8f-16a34d892442/full/1686,/0/default.jpg",
+   "title": "Stacks of Wheat (Sunset, Snow Effect) — Claude Monet, 1890–91"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/98e60cb0-0cd5-42ec-8e2f-373104b12e3f/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/98e60cb0-0cd5-42ec-8e2f-373104b12e3f/full/!3840%2C2160/0/default.jpg",
+   "title": "The Willows — Claude Monet, 1880"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1940.534/1940.534_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1940.534/1940.534_print.jpg",
+   "title": "Boats at Berck-sur-Mer — Édouard Manet, 1873"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/0b9cefb5-1ee4-401a-8154-8d4039191a28/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/0b9cefb5-1ee4-401a-8154-8d4039191a28/full/!3840%2C2160/0/default.jpg",
+   "title": "The Japanese Footbridge — Claude Monet, 1899"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/db94c894-a24c-c2e0-9db9-0506567a0152/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/db94c894-a24c-c2e0-9db9-0506567a0152/full/1686,/0/default.jpg",
+   "title": "Poppy Field (Giverny) — Claude Monet, 1890–91"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/9b536eb8-6b53-42d5-aa3c-5e8b02f0b37a/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/9b536eb8-6b53-42d5-aa3c-5e8b02f0b37a/full/!3840%2C2160/0/default.jpg",
+   "title": "The Seine at Giverny — Claude Monet, 1897"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/4c364c64-2108-4e19-5fc5-1ab26ba924a7/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/4c364c64-2108-4e19-5fc5-1ab26ba924a7/full/1686,/0/default.jpg",
+   "title": "Stacks of Wheat (End of Day, Autumn) — Claude Monet, 1890–91"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/73069488-cbc0-412b-a9fd-8094e24e2915/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/73069488-cbc0-412b-a9fd-8094e24e2915/full/!3840%2C2160/0/default.jpg",
+   "title": "Ships Riding on the Seine at Rouen — Claude Monet, 1872/1873"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/bb8d8019-7d4b-4b27-8098-436ff7b1d3f6/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/bb8d8019-7d4b-4b27-8098-436ff7b1d3f6/full/!3840%2C2160/0/default.jpg",
+   "title": "Regatta at Argenteuil — Auguste Renoir, 1874"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/ff85b5dc-6632-465f-a147-a2077fda92cb/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/ff85b5dc-6632-465f-a147-a2077fda92cb/full/!3840%2C2160/0/default.jpg",
+   "title": "Odalisque — Auguste Renoir, 1870"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/a09fb093-8aa6-460e-971d-e22dd3425ac8/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/a09fb093-8aa6-460e-971d-e22dd3425ac8/full/!3840%2C2160/0/default.jpg",
+   "title": "Maison de la Poste, Cagnes — Auguste Renoir, 1906/1907"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/798b462e-a54f-4750-bc2a-e96172576fcb/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/798b462e-a54f-4750-bc2a-e96172576fcb/full/!3840%2C2160/0/default.jpg",
+   "title": "The Sisters — Berthe Morisot, 1869"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/33e69f85-6eec-4d80-8ddd-48fde0795bef/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/33e69f85-6eec-4d80-8ddd-48fde0795bef/full/!3840%2C2160/0/default.jpg",
+   "title": "Landscape between Storms — Auguste Renoir, 1874/1875"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/b580ff1e-a8d3-4361-b8c1-1bb6726cf2f9/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/b580ff1e-a8d3-4361-b8c1-1bb6726cf2f9/full/!3840%2C2160/0/default.jpg",
+   "title": "Madame Monet and Her Son — Auguste Renoir, 1874"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/3f119583-f306-4b54-a3c4-e2a1978a3cf7/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/3f119583-f306-4b54-a3c4-e2a1978a3cf7/full/!3840%2C2160/0/default.jpg",
+   "title": "Hampton Court Green — Camille Pissarro, 1891"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/8bd40b36-43ea-8b02-d76a-b325962b86db/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/8bd40b36-43ea-8b02-d76a-b325962b86db/full/1686,/0/default.jpg",
+   "title": "Stack of Wheat (Thaw, Sunset) — Claude Monet, 1890–91"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/e9179922-f68d-34c5-481d-abf49e046863/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/e9179922-f68d-34c5-481d-abf49e046863/full/1686,/0/default.jpg",
+   "title": "Charing Cross Bridge, London — Claude Monet, 1901"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/e0a3e22c-e07f-4bcd-bf5e-281ae150093c/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/e0a3e22c-e07f-4bcd-bf5e-281ae150093c/full/!3840%2C2160/0/default.jpg",
+   "title": "Still Life with Melon and Peaches — Edouard Manet, c. 1866"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/0408957a-17a2-49d8-96dd-f3ee2acb77b3/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/0408957a-17a2-49d8-96dd-f3ee2acb77b3/full/!3840%2C2160/0/default.jpg",
+   "title": "Boulevard Héloïse, Argenteuil — Alfred Sisley, 1872"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/365b5dfe-d315-4c52-9fed-e68b307f9ac0/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/365b5dfe-d315-4c52-9fed-e68b307f9ac0/full/!3840%2C2160/0/default.jpg",
+   "title": "The Races — Edgar Degas, 1871-1872"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/2b30e687-4526-f487-cedc-448b3188fd19/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/2b30e687-4526-f487-cedc-448b3188fd19/full/1686,/0/default.jpg",
+   "title": "The Customs House at Varengeville — Claude Monet, 1897"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/8d7eff38-fff0-4f9b-9e36-9088b412864e/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/8d7eff38-fff0-4f9b-9e36-9088b412864e/full/!3840%2C2160/0/default.jpg",
+   "title": "The Old Musician — Edouard Manet, 1862"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/ec1f6262-09c2-8f7e-baa9-9c0b267337ff/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/ec1f6262-09c2-8f7e-baa9-9c0b267337ff/full/1686,/0/default.jpg",
+   "title": "The Petite Creuse River — Claude Monet, 1889"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/27c1d720-8ca5-79a4-5e51-530bf75c1591/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/27c1d720-8ca5-79a4-5e51-530bf75c1591/full/1686,/0/default.jpg",
+   "title": "Stack of Wheat — Claude Monet, 1890–91"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/5aabd016-748d-4f81-855d-7963dc5a62b4/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/5aabd016-748d-4f81-855d-7963dc5a62b4/full/!3840%2C2160/0/default.jpg",
+   "title": "The Dance Class — Edgar Degas, c. 1873"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/bf6c7c73-82e8-4ef7-8ac8-71920c8eb2b9/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/bf6c7c73-82e8-4ef7-8ac8-71920c8eb2b9/full/!3840%2C2160/0/default.jpg",
+   "title": "The Harbor at Lorient — Berthe Morisot, 1869"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/6f61a6fc-dcd8-e801-0ad8-5f7e561d91b6/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/6f61a6fc-dcd8-e801-0ad8-5f7e561d91b6/full/1686,/0/default.jpg",
+   "title": "Waterloo Bridge, Gray Weather — Claude Monet, 1900"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/31b63be6-35c8-4e1d-b24e-a573f317ead1/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/31b63be6-35c8-4e1d-b24e-a573f317ead1/full/!3840%2C2160/0/default.jpg",
+   "title": "Pears — Edouard Manet, 1880"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/aca3980f-d5bc-44cb-940d-791f9e8efc88/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/aca3980f-d5bc-44cb-940d-791f9e8efc88/full/!3840%2C2160/0/default.jpg",
+   "title": "Madame Camus — Edgar Degas, 1869/1870"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/6dc9ca49-ea8c-4314-985a-ba2cfc3965cd/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/6dc9ca49-ea8c-4314-985a-ba2cfc3965cd/full/!3840%2C2160/0/default.jpg",
+   "title": "Little Girl in a Blue Armchair — Mary Cassatt, 1878"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1941.14/1941.14_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1941.14/1941.14_print.jpg",
+   "title": "Roses in a Vase — Pierre-Auguste Renoir, c. 1890"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/27baf3ca-13f4-43ae-a17c-9d50785f526f/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/27baf3ca-13f4-43ae-a17c-9d50785f526f/full/!3840%2C2160/0/default.jpg",
+   "title": "Marly-le-Roi — Alfred Sisley, c. 1875"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/4eb368b5-3b66-ae2c-bd4a-2643015e05fc/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/4eb368b5-3b66-ae2c-bd4a-2643015e05fc/full/1686,/0/default.jpg",
+   "title": "The Crystal Palace — Camille Pissarro, 1871"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1950.89/1950.89_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1950.89/1950.89_print.jpg",
+   "title": "Reading — Berthe Morisot, 1873"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/9a6b05c3-5d08-4bd6-b1c5-214682fc8d7e/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/9a6b05c3-5d08-4bd6-b1c5-214682fc8d7e/full/!3840%2C2160/0/default.jpg",
+   "title": "Madame René de Gas — Edgar Degas, 1872/1873"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/5044a30b-b86e-4c12-9178-7aedaadb36e6/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/5044a30b-b86e-4c12-9178-7aedaadb36e6/full/!3840%2C2160/0/default.jpg",
+   "title": "The Riders — Edgar Degas, c. 1885"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/e291058c-0769-493c-a5f3-8e0e64e9ea46/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/e291058c-0769-493c-a5f3-8e0e64e9ea46/full/!3840%2C2160/0/default.jpg",
+   "title": "The Artist's Garden at Eragny — Camille Pissarro, 1898"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/56303f18-6101-4d5d-9b03-20b58d657afa/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/56303f18-6101-4d5d-9b03-20b58d657afa/full/!3840%2C2160/0/default.jpg",
+   "title": "Pont Neuf, Paris — Auguste Renoir, 1872"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/6d47c316-c131-460f-9b1e-77f501bf0633/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/6d47c316-c131-460f-9b1e-77f501bf0633/full/!3840%2C2160/0/default.jpg",
+   "title": "The Blue River — Auguste Renoir, c. 1890/1900"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/1921981a-82c4-46ee-8cec-185aa18e2538/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/1921981a-82c4-46ee-8cec-185aa18e2538/full/!3840%2C2160/0/default.jpg",
+   "title": "Boulevard des Italiens, Morning, Sunlight — Camille Pissarro, 1897"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/f722edfb-50df-4e71-8e89-a2ad2a7f524d/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/f722edfb-50df-4e71-8e89-a2ad2a7f524d/full/!3840%2C2160/0/default.jpg",
+   "title": "Young Peasant Girls Resting in the Fields near Pontoise — Camille Pissarro, 1882"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/4cecf562-4ced-4cfa-92bf-b6a32ce4cff3/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/4cecf562-4ced-4cfa-92bf-b6a32ce4cff3/full/!3840%2C2160/0/default.jpg",
+   "title": "Horses in a Meadow — Edgar Degas, 1871"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/f7896300-10dd-4eec-ae25-bf689ce99015/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/f7896300-10dd-4eec-ae25-bf689ce99015/full/!3840%2C2160/0/default.jpg",
+   "title": "The Louvre, Afternoon, Rainy Weather — Camille Pissarro, 1900"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/e11d2304-c999-4d2f-86d4-65e3362394ae/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/e11d2304-c999-4d2f-86d4-65e3362394ae/full/!3840%2C2160/0/default.jpg",
+   "title": "View of Monte Carlo from Cap Martin — Auguste Renoir, c. 1884"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/67379c7a-3255-40a9-8716-13af1c46356a/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/67379c7a-3255-40a9-8716-13af1c46356a/full/!3840%2C2160/0/default.jpg",
+   "title": "Masked Ball at the Opera — Edouard Manet, 1873"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/39a9ac6c-8098-491f-8a9f-b517567275d5/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/39a9ac6c-8098-491f-8a9f-b517567275d5/full/!3840%2C2160/0/default.jpg",
+   "title": "Landscape at Les Pâtis, Pontoise — Camille Pissarro, 1868"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/1153f2b7-bfe6-4159-8ca4-211ce86564b1/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/1153f2b7-bfe6-4159-8ca4-211ce86564b1/full/!3840%2C2160/0/default.jpg",
+   "title": "Oarsmen at Chatou — Auguste Renoir, 1879"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/d4e43d76-594b-ce65-c1a3-45c865624f70/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/d4e43d76-594b-ce65-c1a3-45c865624f70/full/1686,/0/default.jpg",
+   "title": "Snow at Louveciennes — Camille Pissarro, c. 1870"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/73f10a5d-7d60-4d8f-916e-1ad76ef25421/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/73f10a5d-7d60-4d8f-916e-1ad76ef25421/full/!3840%2C2160/0/default.jpg",
+   "title": "Orchard in Bloom, Louveciennes — Camille Pissarro, 1872"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/94413b0f-688f-4cf4-9a08-f52e836faab4/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/94413b0f-688f-4cf4-9a08-f52e836faab4/full/!3840%2C2160/0/default.jpg",
+   "title": "The Fence — Camille Pissarro, 1872"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1951.356/1951.356_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1951.356/1951.356_print.jpg",
+   "title": "Edge of the Woods Near L'Hermitage, Pontoise — Camille Pissarro, 1879"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/1d18373f-5ced-4d68-bbc5-c50097ca4644/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/1d18373f-5ced-4d68-bbc5-c50097ca4644/full/!3840%2C2160/0/default.jpg",
+   "title": "The Mussel Harvest — Auguste Renoir, 1879"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/2f61c3b8-00ff-41d4-941a-9d639c291472/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/2f61c3b8-00ff-41d4-941a-9d639c291472/full/!3840%2C2160/0/default.jpg",
+   "title": "Place du Carrousel, Paris — Camille Pissarro, 1900"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/594b2f21-2660-4a52-9c8e-599eb52c9079/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/594b2f21-2660-4a52-9c8e-599eb52c9079/full/!3840%2C2160/0/default.jpg",
+   "title": "Child with Toys - Gabrielle and the Artist's Son, Jean — Auguste Renoir, 1895-1896"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/0191f5a7-69f5-4e95-a9cf-11fa232f6db2/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/0191f5a7-69f5-4e95-a9cf-11fa232f6db2/full/!3840%2C2160/0/default.jpg",
+   "title": "Picking Flowers — Auguste Renoir, 1875"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1958.25/1958.25_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1958.25/1958.25_print.jpg",
+   "title": "Paul Lafond and Alphonse Cherfils Examining a Painting — Edgar Degas, c. 1878–80"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/8677586b-668f-42c9-b76c-f4ab7bdac80d/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/8677586b-668f-42c9-b76c-f4ab7bdac80d/full/!3840%2C2160/0/default.jpg",
+   "title": "Four Dancers — Edgar Degas, c. 1899"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/07d8dd31-d44b-85aa-ab09-ca51ee86f631/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/07d8dd31-d44b-85aa-ab09-ca51ee86f631/full/1686,/0/default.jpg",
+   "title": "Sandvika, Norway — Claude Monet, 1895"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/4ea1a505-ffe0-4045-9323-454992344051/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/4ea1a505-ffe0-4045-9323-454992344051/full/!3840%2C2160/0/default.jpg",
+   "title": "Young Spanish Woman with a Guitar — Auguste Renoir, 1898"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_print.jpg",
+   "title": "Water Lilies (Agapanthus) — Claude Monet, c. 1915–26"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/2020.113/2020.113_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/2020.113/2020.113_print.jpg",
+   "title": "Fishmarket — Camille Pissarro, 1902"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/eaf98472-70cc-0005-c2c9-6109f549f24a/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/eaf98472-70cc-0005-c2c9-6109f549f24a/full/1686,/0/default.jpg",
+   "title": "Boats on the Beach at Étretat — Claude Monet, 1885"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/c12058f4-188f-c6ed-f0fe-52b32acfb296/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/c12058f4-188f-c6ed-f0fe-52b32acfb296/full/1686,/0/default.jpg",
+   "title": "Apples and Grapes — Claude Monet, 1880"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/2765aee9-3d78-ec6c-5c66-a1d9dc8173f6/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/2765aee9-3d78-ec6c-5c66-a1d9dc8173f6/full/1686,/0/default.jpg",
+   "title": "Rocks at Port-Goulphar, Belle-Île — Claude Monet, 1886"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/b0effb1c-ff23-bbaa-f809-9fd94e31c1a0/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/b0effb1c-ff23-bbaa-f809-9fd94e31c1a0/full/1686,/0/default.jpg",
+   "title": "Cliff Walk at Pourville — Claude Monet, 1882"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/b74f7de3-fb66-406b-80b9-3a8381097bf6/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/b74f7de3-fb66-406b-80b9-3a8381097bf6/full/!3840%2C2160/0/default.jpg",
+   "title": "Flood at Port-Marly — Alfred Sisley, 1872"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/1c2440bb-63a8-434b-8cd9-8307226aa917/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/1c2440bb-63a8-434b-8cd9-8307226aa917/full/!3840%2C2160/0/default.jpg",
+   "title": "Meadow — Alfred Sisley, 1875"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/4d1b3ad0-14db-0d21-ad9f-17abb8bdfbb5/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/4d1b3ad0-14db-0d21-ad9f-17abb8bdfbb5/full/1686,/0/default.jpg",
+   "title": "Bordighera — Claude Monet, 1884"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/66f95ea3-a11a-1cf4-6599-d0a49bb25744/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/66f95ea3-a11a-1cf4-6599-d0a49bb25744/full/1686,/0/default.jpg",
+   "title": "On the Bank of the Seine, Bennecourt — Claude Monet, 1868"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/391cb2aa-b6d1-4417-979c-9e29337ce027/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/391cb2aa-b6d1-4417-979c-9e29337ce027/full/!3840%2C2160/0/default.jpg",
+   "title": "First Snow at Veneux-Nadon — Alfred Sisley, 1878"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/7d533ed4-ff54-fa2c-64f4-2b16bfbb5880/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/7d533ed4-ff54-fa2c-64f4-2b16bfbb5880/full/1686,/0/default.jpg",
+   "title": "The Artist's House at Argenteuil — Claude Monet, 1873"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/64c38f6d-f0d5-b553-a27e-3552550f351a/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/64c38f6d-f0d5-b553-a27e-3552550f351a/full/1686,/0/default.jpg",
+   "title": "Venice, Palazzo Dario — Claude Monet, 1908"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/3313430c-1c8b-4b56-9563-7b20a070c6ef/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/3313430c-1c8b-4b56-9563-7b20a070c6ef/full/!3840%2C2160/0/default.jpg",
+   "title": "Skiffs — Gustave Caillebotte, 1877"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/f8b6727d-6998-4f2a-9708-8694b9c69f54/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/f8b6727d-6998-4f2a-9708-8694b9c69f54/full/!3840%2C2160/0/default.jpg",
+   "title": "The Boating Party — Mary Cassatt, 1893/1894"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/3d950ecc-73f4-c28a-f216-0940b23fa5e8/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/3d950ecc-73f4-c28a-f216-0940b23fa5e8/full/1686,/0/default.jpg",
+   "title": "The Banks of the Marne in Winter — Camille Pissarro, 1866"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/16d3f97b-02d2-4b95-a6c6-41385098d873/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/16d3f97b-02d2-4b95-a6c6-41385098d873/full/!3840%2C2160/0/default.jpg",
+   "title": "Hanging the Laundry out to Dry — Berthe Morisot, 1875"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/feacc066-4ff8-417c-b2be-f38de838e530/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/feacc066-4ff8-417c-b2be-f38de838e530/full/!3840%2C2160/0/default.jpg",
+   "title": "Old House at East Hampton — Childe Hassam, 1916"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/eae1e446-f067-4f1e-8eb4-b212b3ea0f35/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/eae1e446-f067-4f1e-8eb4-b212b3ea0f35/full/!3840%2C2160/0/default.jpg",
+   "title": "Poppies, Isles of Shoals — Childe Hassam, 1891"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/a167f440-ad1c-481e-ada0-2f6962d54e64/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/a167f440-ad1c-481e-ada0-2f6962d54e64/full/!3840%2C2160/0/default.jpg",
+   "title": "The Banks of the Oise — Alfred Sisley, 1877/1878"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/4b9ac5d4-7ce4-4259-a28e-d8bbe6794ffe/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/4b9ac5d4-7ce4-4259-a28e-d8bbe6794ffe/full/!3840%2C2160/0/default.jpg",
+   "title": "The Road in the Woods — Alfred Sisley, 1879"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/0dff6c29-1e00-45cb-90ba-49a8ef600e15/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/0dff6c29-1e00-45cb-90ba-49a8ef600e15/full/!3840%2C2160/0/default.jpg",
+   "title": "A North East Headland — Childe Hassam, 1901"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/3e005f8a-d37f-871b-15bb-89756f1ed2e9/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/3e005f8a-d37f-871b-15bb-89756f1ed2e9/full/1686,/0/default.jpg",
+   "title": "Fruits of the Midi — Pierre-Auguste Renoir, 1881"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/2020.105/2020.105_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/2020.105/2020.105_print.jpg",
+   "title": "Villas at Trouville — Gustave Caillebotte, 1884"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/053f9be8-3617-c4ef-36cd-1deb5e13b288/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/053f9be8-3617-c4ef-36cd-1deb5e13b288/full/1686,/0/default.jpg",
+   "title": "Rabbit Warren at Pontoise, Snow — Camille Pissarro, 1879"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/ed7aa098-e5c9-04dd-b09c-3416d1c56854/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/ed7aa098-e5c9-04dd-b09c-3416d1c56854/full/1686,/0/default.jpg",
+   "title": "Watering Place at Marly — Alfred Sisley, 1875"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/0ff20364-c795-c2ca-c1e8-e5a848f09554/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/0ff20364-c795-c2ca-c1e8-e5a848f09554/full/1686,/0/default.jpg",
+   "title": "The Place du Havre, Paris — Camille Pissarro, 1893"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT1556.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT1556.jpg",
+   "title": "A Cowherd at Valhermeil, Auvers-sur-Oise — Camille Pissarro, 1874"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/c4425cb6-d8b5-6390-603d-7f802406d05d/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/c4425cb6-d8b5-6390-603d-7f802406d05d/full/1686,/0/default.jpg",
+   "title": "The Seine at Port-Marly, Piles of Sand — Alfred Sisley, 1875"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/1a1b74fe-ff2a-8991-0581-5d420f0b840e/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/1a1b74fe-ff2a-8991-0581-5d420f0b840e/full/1686,/0/default.jpg",
+   "title": "Lunch at the Restaurant Fournaise (The Rowers' Lunch) — Pierre-Auguste Renoir, 1875"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/45f18edb-fa34-4907-8d14-3e14098d304c/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/45f18edb-fa34-4907-8d14-3e14098d304c/full/!3840%2C2160/0/default.jpg",
+   "title": "Before the Ballet — Edgar Degas, 1890/1892"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/26e1c560-acca-3148-46dc-c144ac22bd3e/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/26e1c560-acca-3148-46dc-c144ac22bd3e/full/1686,/0/default.jpg",
+   "title": "Near the Lake — Pierre-Auguste Renoir, 1879–80"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/fd747ab9-ce9d-41d9-b8d4-9004ec37ee82/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/fd747ab9-ce9d-41d9-b8d4-9004ec37ee82/full/!3840%2C2160/0/default.jpg",
+   "title": "The Dance Lesson — Edgar Degas, c. 1879"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-20338-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-20338-001.jpg",
+   "title": "Hills around the Bay of Moulin Huet, Guernsey — Auguste Renoir, 1883"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/47be487b-b414-4a14-949b-142ba8336779/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/47be487b-b414-4a14-949b-142ba8336779/full/!3840%2C2160/0/default.jpg",
+   "title": "A Friendly Call — William Merritt Chase, 1895"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/cdaccfb5-72ad-4eab-a6dc-3c63ac2bf667/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/cdaccfb5-72ad-4eab-a6dc-3c63ac2bf667/full/!3840%2C2160/0/default.jpg",
+   "title": "Figures on the Beach — Eugène Boudin, c. 1867/1870"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT1878.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT1878.jpg",
+   "title": "The Bay of Naples — Auguste Renoir, 1881"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/0f076222-52b2-9bb4-4409-72fdf485d895/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/0f076222-52b2-9bb4-4409-72fdf485d895/full/1686,/0/default.jpg",
+   "title": "A Turn in the Road — Alfred Sisley, 1873"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/a4ebcfef-d85e-4cdb-984d-e4e78d517fa1/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/a4ebcfef-d85e-4cdb-984d-e4e78d517fa1/full/!3840%2C2160/0/default.jpg",
+   "title": "Bathing Time at Deauville — Eugène Boudin, 1865"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/c233d88b-fe56-6b9e-d5c2-47b9a7386756/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/c233d88b-fe56-6b9e-d5c2-47b9a7386756/full/1686,/0/default.jpg",
+   "title": "Street in Moret — Alfred Sisley, c. 1890"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/b4ee4891-5d7b-11ad-93df-2b64e34de991/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/b4ee4891-5d7b-11ad-93df-2b64e34de991/full/1686,/0/default.jpg",
+   "title": "The Little Pond, Appledore — Childe Hassam, 1890"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/4a3e29f1-a598-4902-b75e-f1061d4f5543/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/4a3e29f1-a598-4902-b75e-f1061d4f5543/full/!3840%2C2160/0/default.jpg",
+   "title": "Jetty and Wharf at Trouville — Eugène Boudin, 1863"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/208a01da-c708-4b7e-980b-9dfffb94cbf1/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/208a01da-c708-4b7e-980b-9dfffb94cbf1/full/!3840%2C2160/0/default.jpg",
+   "title": "Beach Scene — Eugène Boudin, 1862"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/85f2142e-1b34-4e75-a077-62de44276f88/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/85f2142e-1b34-4e75-a077-62de44276f88/full/!3840%2C2160/0/default.jpg",
+   "title": "Beach Scene at Trouville — Eugène Boudin, 1863"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/c5a88ee6-50af-49f5-872a-bd410a12df36/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/c5a88ee6-50af-49f5-872a-bd410a12df36/full/!3840%2C2160/0/default.jpg",
+   "title": "Drawbridge - Long Branch R. R — Theodore Robinson, 1894"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/b94db39d-9c08-4e31-9373-a042b662ead6/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/b94db39d-9c08-4e31-9373-a042b662ead6/full/!3840%2C2160/0/default.jpg",
+   "title": "The Beach at Villerville — Eugène Boudin, 1864"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/97460341-dbc0-4d49-84fa-cf52b6ca7324/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/97460341-dbc0-4d49-84fa-cf52b6ca7324/full/!3840%2C2160/0/default.jpg",
+   "title": "The Western Ramparts at Aigues-Mortes — Frédéric Bazille, 1867"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT1860.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT1860.jpg",
+   "title": "Two Young Peasant Women — Camille Pissarro, 1891–92"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/a188a0aa-aac6-422c-9645-7d4112c3af7d/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/a188a0aa-aac6-422c-9645-7d4112c3af7d/full/!3840%2C2160/0/default.jpg",
+   "title": "Low Tide at Scheveningen — Eugène Boudin, 1875"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/31f31ddd-bc7a-46e2-a3f5-ccb23873b60c/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/31f31ddd-bc7a-46e2-a3f5-ccb23873b60c/full/!3840%2C2160/0/default.jpg",
+   "title": "Washerwoman near Trouville — Eugène Boudin, c. 1872/1876"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/5cf55c86-c394-4f98-98ac-e8080eb56fa3/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/5cf55c86-c394-4f98-98ac-e8080eb56fa3/full/!3840%2C2160/0/default.jpg",
+   "title": "On the Jetty — Eugène Boudin, c. 1869/1870"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/5258dd44-266b-4d20-b4eb-d8a26f5ecdda/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/5258dd44-266b-4d20-b4eb-d8a26f5ecdda/full/!3840%2C2160/0/default.jpg",
+   "title": "Washerwomen on the Beach of Etretat — Eugène Boudin, 1894"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/88b584ac-904a-41f6-ae3a-0bada5224a3e/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/88b584ac-904a-41f6-ae3a-0bada5224a3e/full/!3840%2C2160/0/default.jpg",
+   "title": "Fair in Brittany — Eugène Boudin, 1874"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/d6f248cf-a24b-4053-9d2a-b22c2276836d/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/d6f248cf-a24b-4053-9d2a-b22c2276836d/full/!3840%2C2160/0/default.jpg",
+   "title": "Festival in the Harbor of Honfleur — Eugène Boudin, 1858"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-037.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-037.jpg",
+   "title": "The Garden of the Tuileries on a Winter Afternoon — Camille Pissarro, 1899"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/fe7c8fe5-d009-4871-ba43-99d0de40deb9/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/fe7c8fe5-d009-4871-ba43-99d0de40deb9/full/!3840%2C2160/0/default.jpg",
+   "title": "The Trawlers — Eugène Boudin, 1885"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-20613-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-20613-001.jpg",
+   "title": "Haystacks, Morning, Eragny — Camille Pissarro, 1899"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/ea13b48c-eb3e-4e22-a46f-eca7f63b46d2/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/ea13b48c-eb3e-4e22-a46f-eca7f63b46d2/full/!3840%2C2160/0/default.jpg",
+   "title": "Ships and Sailing Boats Leaving Le Havre — Eugène Boudin, 1887"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/23a2e880-4b64-4ac1-95de-42f391a759ea/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/23a2e880-4b64-4ac1-95de-42f391a759ea/full/!3840%2C2160/0/default.jpg",
+   "title": "On the Beach — Eugène Boudin, 1894"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT1042.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT1042.jpg",
+   "title": "The Garden of the Tuileries on a Spring Morning — Camille Pissarro, 1899"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-21959-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-21959-001.jpg",
+   "title": "The Boulevard Montmartre on a Winter Morning — Camille Pissarro, 1897"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/02c8ff0d-dc16-4120-b611-90a2ed8de407/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/02c8ff0d-dc16-4120-b611-90a2ed8de407/full/!3840%2C2160/0/default.jpg",
+   "title": "Women on the Beach at Berck — Eugène Boudin, 1881"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1935.217/1935.217_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1935.217/1935.217_print.jpg",
+   "title": "Storm Clouds — John Henry Twachtman, 1880"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1986.73/1986.73_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1986.73/1986.73_print.jpg",
+   "title": "View of Bordeaux, from the Quai des Chartrons — Eugène Boudin, 1874"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1917.63/1917.63_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1917.63/1917.63_print.jpg",
+   "title": "Beach Scene — Eugène Boudin, c. 1865–1867"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP136266.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP136266.jpg",
+   "title": "View of the Seacoast near Wargemont in Normandy — Auguste Renoir, 1880"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/cb524d0a-8ec6-400d-a6ee-e90bcb0cf74a/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/cb524d0a-8ec6-400d-a6ee-e90bcb0cf74a/full/!3840%2C2160/0/default.jpg",
+   "title": "Concert at the Casino of Deauville — Eugène Boudin, 1865"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-21958-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-21958-001.jpg",
+   "title": "Still Life with Apples and Pitcher — Camille Pissarro, 1872"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT1868.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT1868.jpg",
+   "title": "The Public Garden at Pontoise — Camille Pissarro, 1874"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT1140.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT1140.jpg",
+   "title": "Still Life with Peaches — Auguste Renoir, 1881"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/647b0ec9-3894-4e13-b0ae-a263b4898abe/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/647b0ec9-3894-4e13-b0ae-a263b4898abe/full/!3840%2C2160/0/default.jpg",
+   "title": "On the Beach, Trouville — Eugène Boudin, 1887"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/3aabc076-e658-48c9-b48c-d6ce8a868bde/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/3aabc076-e658-48c9-b48c-d6ce8a868bde/full/!3840%2C2160/0/default.jpg",
+   "title": "Coast of Brittany — Eugène Boudin, 1870"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP130325.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP130325.jpg",
+   "title": "View of Marly-le-Roi from Coeur-Volant — Alfred Sisley, 1876"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-23203-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-23203-001.jpg",
+   "title": "Still Life with Peaches and Grapes — Auguste Renoir, 1881"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/fa591eb0-29d2-44fb-81e7-42d25e8642b0/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/fa591eb0-29d2-44fb-81e7-42d25e8642b0/full/!3840%2C2160/0/default.jpg",
+   "title": "Le Havre — Eugène Boudin, 1883"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT1863.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT1863.jpg",
+   "title": "Morning, An Overcast Day, Rouen — Camille Pissarro, 1896"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/f7b63edb-7c72-4afa-832d-1fe89820da2e/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/f7b63edb-7c72-4afa-832d-1fe89820da2e/full/!3840%2C2160/0/default.jpg",
+   "title": "Obweebetuck — Julian Alden Weir, c. 1908"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/1b205f03-ef58-4ce4-9980-ed4a777ff30b/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/1b205f03-ef58-4ce4-9980-ed4a777ff30b/full/!3840%2C2160/0/default.jpg",
+   "title": "The Towpath — Johan Barthold Jongkind, 1864"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1957.423/1957.423_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1957.423/1957.423_print.jpg",
+   "title": "Gray Day on the Bay — William Merritt Chase, c. 1886"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1964.282/1964.282_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1964.282/1964.282_print.jpg",
+   "title": "Valley of the Sédelle at Pont Charraud: White Frost — Armand Guillaumin, c.1903–1911"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/fbc1ce61-2a72-4cc8-8626-60c5a45110ec/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/fbc1ce61-2a72-4cc8-8626-60c5a45110ec/full/!3840%2C2160/0/default.jpg",
+   "title": "Return of the Terre-Neuvier — Eugène Boudin, 1875"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/05d1b6ea-8357-4fe6-a2ca-2db4fff480c6/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/05d1b6ea-8357-4fe6-a2ca-2db4fff480c6/full/!3840%2C2160/0/default.jpg",
+   "title": "Entrance to the Harbor, Le Havre — Eugène Boudin, 1883"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/f516da35-7fce-4699-9eed-b9d7f0df8b27/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/f516da35-7fce-4699-9eed-b9d7f0df8b27/full/!3840%2C2160/0/default.jpg",
+   "title": "Gathering Autumn Flowers — William Merritt Chase, 1894/1895"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1993.236/1993.236_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1993.236/1993.236_print.jpg",
+   "title": "The Seine at Bas-Meudon — Johan Barthold Jongkind, 1865"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-041.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-041.jpg",
+   "title": "The Bridge at Villeneuve-la-Garenne — Alfred Sisley, 1872"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/2c964e55-3f80-43c3-a581-1d7a276b6d0f/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/2c964e55-3f80-43c3-a581-1d7a276b6d0f/full/!3840%2C2160/0/default.jpg",
+   "title": "Young Woman with Peonies — Frédéric Bazille, 1870"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-20336-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-20336-001.jpg",
+   "title": "Sahurs Meadows in Morning Sun — Alfred Sisley, 1894"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/31b66660-52db-433c-a969-033fb716c138/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/31b66660-52db-433c-a969-033fb716c138/full/!3840%2C2160/0/default.jpg",
+   "title": "The Valley of the Seine, from the Hills of Giverny — Theodore Robinson, 1892"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1927.171/1927.171_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1927.171/1927.171_print.jpg",
+   "title": "The Building of the Dam — Julian Alden Weir, 1908"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1957.422/1957.422_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1957.422/1957.422_print.jpg",
+   "title": "Marine — William Merritt Chase, c. 1888"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT1927.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT1927.jpg",
+   "title": "The Pink Dress (Albertie-Marguerite Carré, later Madame Ferdinand-Henri Himmes, 1854–1935) — Berthe Morisot, ca. 1870"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/24f75bef-6596-4eac-8470-719b2f9876ec/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/24f75bef-6596-4eac-8470-719b2f9876ec/full/!3840%2C2160/0/default.jpg",
+   "title": "Winter Harmony — John Henry Twachtman, c. 1890/1900"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-22989-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-22989-001.jpg",
+   "title": "The Road from Versailles to Louveciennes — Alfred Sisley, probably 1879"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-33708-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-33708-001.jpg",
+   "title": "Rue Eugène Moussoir at Moret: Winter — Alfred Sisley, 1891"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/b587fc1c-9778-425a-9914-7d03cc5fad23/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/b587fc1c-9778-425a-9914-7d03cc5fad23/full/!3840%2C2160/0/default.jpg",
+   "title": "U.S. Thread Company Mills, Willimantic, Connecticut — Julian Alden Weir, c. 1893/1897"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT1928.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT1928.jpg",
+   "title": "Young Woman Knitting — Berthe Morisot, ca. 1883"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1938.333/1938.333_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1938.333/1938.333_print.jpg",
+   "title": "The Old Road to the Sea — William Merritt Chase, c. 1893"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1963.573/1963.573_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1963.573/1963.573_print.jpg",
+   "title": "The Banks of the Marne at Charenton — Armand Guillaumin, c. 1895"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/2a0cc79d-9f16-29fe-3ff8-98a56e54345f/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/2a0cc79d-9f16-29fe-3ff8-98a56e54345f/full/1686,/0/default.jpg",
+   "title": "A Roadside Tavern — Johan Barthold Jongkind, 1863"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/a67c4473-57a4-9807-a94e-1136d3daf876/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/a67c4473-57a4-9807-a94e-1136d3daf876/full/1686,/0/default.jpg",
+   "title": "A Holiday — Edward Henry Potthast, c. 1915"
+  }
+ ]
+}

@@ -1,0 +1,874 @@
+{
+ "photos": [
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/a38e2828-ec6f-ece1-a30f-70243449197b/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/a38e2828-ec6f-ece1-a30f-70243449197b/full/1686,/0/default.jpg",
+   "title": "Stacks of Wheat (End of Summer) — Claude Monet, 1890–91"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+   "title": "A Sunday on La Grande Jatte — 1884 — Georges Seurat, 1884–86, border added 1888–89"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/1cddae1c-99d5-462f-4aa6-128c0732ac11/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/1cddae1c-99d5-462f-4aa6-128c0732ac11/full/1686,/0/default.jpg",
+   "title": "Still Life—Strawberries, Nuts, &c — Raphaelle Peale, 1822"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/95be2572-b53d-8e7b-abc9-10eb48d4fa5d/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/95be2572-b53d-8e7b-abc9-10eb48d4fa5d/full/1686,/0/default.jpg",
+   "title": "The Beach at Sainte-Adresse — Claude Monet, 1867"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/8641479e-c93e-f1a8-9925-19be061706da/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/8641479e-c93e-f1a8-9925-19be061706da/full/1686,/0/default.jpg",
+   "title": "Fishing Boats with Hucksters Bargaining for Fish — Joseph Mallord William Turner, 1837–38"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/1686,/0/default.jpg",
+   "title": "The Bedroom — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/ae6ac285-6887-dd76-4570-d379c786dfae/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/ae6ac285-6887-dd76-4570-d379c786dfae/full/1686,/0/default.jpg",
+   "title": "Arlésiennes (Mistral) — Paul Gauguin, 1888"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/52ac8996-3460-cf71-cb42-5c4d0aa29b74/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/52ac8996-3460-cf71-cb42-5c4d0aa29b74/full/1686,/0/default.jpg",
+   "title": "The Basket of Apples — Paul Cezanne, c. 1893"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/d4ca6321-8656-3d3f-a362-2ee297b2b813/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/d4ca6321-8656-3d3f-a362-2ee297b2b813/full/1686,/0/default.jpg",
+   "title": "The Bay of Marseille, Seen from L'Estaque — Paul Cezanne, c. 1885"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP119115.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP119115.jpg",
+   "title": "The Harvesters — Pieter Bruegel the Elder, 1565"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-13360-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-13360-001.jpg",
+   "title": "Whalers — Joseph Mallord William Turner, ca. 1845"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-687-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-687-001.jpg",
+   "title": "The Musicians — Caravaggio (Michelangelo Merisi), 1597"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT47.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT47.jpg",
+   "title": "Still Life with Apples and a Pot of Primroses — Paul Cézanne, ca. 1890"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP231550.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP231550.jpg",
+   "title": "The Card Players — Paul Cézanne, 1890–92"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/65db9e21-83c3-1cc6-7240-1e1996d87f52/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/65db9e21-83c3-1cc6-7240-1e1996d87f52/full/1686,/0/default.jpg",
+   "title": "Equestrienne (At the Cirque Fernando) — Henri de Toulouse-Lautrec, 1887–88"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/5dca7347-c6dc-24dd-d073-d705b9cdc575/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/5dca7347-c6dc-24dd-d073-d705b9cdc575/full/1686,/0/default.jpg",
+   "title": "The Herring Net — Winslow Homer, 1885"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/f7b2db45-f393-653c-07ef-84319b0cdb92/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/f7b2db45-f393-653c-07ef-84319b0cdb92/full/1686,/0/default.jpg",
+   "title": "Croquet Scene — Winslow Homer, 1866"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/50034c7f-ce51-00f1-430e-a6f7efc233fc/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/50034c7f-ce51-00f1-430e-a6f7efc233fc/full/1686,/0/default.jpg",
+   "title": "Nocturne: Blue and Gold—Southampton Water — James McNeill Whistler, 1872"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/33fc29fc-097b-576b-c9e6-c3352d9d3f15/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/33fc29fc-097b-576b-c9e6-c3352d9d3f15/full/1686,/0/default.jpg",
+   "title": "View of Cotopaxi — Frederic Edwin Church, 1857"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/400ce9e8-2f67-44e2-dd68-e6c98880d27f/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/400ce9e8-2f67-44e2-dd68-e6c98880d27f/full/1686,/0/default.jpg",
+   "title": "Stoke-by-Nayland — John Constable, 1836"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/37a979be-f546-4a46-856c-fe23a2350a84/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/37a979be-f546-4a46-856c-fe23a2350a84/full/!3840%2C2160/0/default.jpg",
+   "title": "Haymakers at Montfermeil — Georges Seurat, c. 1882"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/0531b959-f183-41ac-b321-e5a3f28c28f1/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/0531b959-f183-41ac-b321-e5a3f28c28f1/full/!3840%2C2160/0/default.jpg",
+   "title": "Haystacks — Georges Seurat, c. 1882"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/52b425a4-1b7f-4f9a-a7c8-3f88611a5243/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/52b425a4-1b7f-4f9a-a7c8-3f88611a5243/full/!3840%2C2160/0/default.jpg",
+   "title": "Peasant with a Hoe — Georges Seurat, c. 1882"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/18092196-50ae-3ff1-9205-1b3110e966c3/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/18092196-50ae-3ff1-9205-1b3110e966c3/full/1686,/0/default.jpg",
+   "title": "Distant View of Niagara Falls — Thomas Cole, 1830"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/2c2a7c71-6ddb-4edf-8564-e03f7c8a08f1/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/2c2a7c71-6ddb-4edf-8564-e03f7c8a08f1/full/!3840%2C2160/0/default.jpg",
+   "title": "Man with a Hoe — Georges Seurat, c. 1882"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/dfabc057-5627-4b59-98be-68b17ab49087/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/dfabc057-5627-4b59-98be-68b17ab49087/full/!3840%2C2160/0/default.jpg",
+   "title": "A Summer Landscape — Georges Seurat, 1883"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/83917675-a070-4626-82ac-860ba13f6fac/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/83917675-a070-4626-82ac-860ba13f6fac/full/!3840%2C2160/0/default.jpg",
+   "title": "The Stone Breaker — Georges Seurat, c. 1882"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/987bd9f9-cfbd-4f4e-b0a4-0d11709f18ac/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/987bd9f9-cfbd-4f4e-b0a4-0d11709f18ac/full/!3840%2C2160/0/default.jpg",
+   "title": "Wooded Landscape with Travelers — Jan Brueghel the Elder, 1610"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/e33d5263-724a-4c8e-b803-c5275c9ad3b6/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/e33d5263-724a-4c8e-b803-c5275c9ad3b6/full/!3840%2C2160/0/default.jpg",
+   "title": "Flowers in a Basket and a Vase — Jan Brueghel the Elder, 1615"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/0cbe27e8-2fec-3445-bc48-ce40a8f2dc25/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/0cbe27e8-2fec-3445-bc48-ce40a8f2dc25/full/1686,/0/default.jpg",
+   "title": "Fish (Still Life) — Édouard Manet, 1864"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-14286-009.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-14286-009.jpg",
+   "title": "Piazza San Marco — Canaletto (Giovanni Antonio Canal), late 1720s"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/0ef454d7-7988-4044-81e3-38daf8dbf70e/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/0ef454d7-7988-4044-81e3-38daf8dbf70e/full/!3840%2C2160/0/default.jpg",
+   "title": "River Landscape — Jan Brueghel the Elder, 1607"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/a7858589-5528-4273-bb1a-638c6a3caca7/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/a7858589-5528-4273-bb1a-638c6a3caca7/full/!3840%2C2160/0/default.jpg",
+   "title": "Waterloo Bridge, London, at Dusk — Claude Monet, 1904"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/5f0f2f71-1428-4fc7-a951-0fab4fe39ffd/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/5f0f2f71-1428-4fc7-a951-0fab4fe39ffd/full/!3840%2C2160/0/default.jpg",
+   "title": "Waterloo Bridge, Gray Day — Claude Monet, 1903"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/7a4bba6e-7c21-42fe-bdd5-7ba7bdeffd16/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/7a4bba6e-7c21-42fe-bdd5-7ba7bdeffd16/full/!3840%2C2160/0/default.jpg",
+   "title": "Still Life with Apples, Sherry, and Tea Cake — Raphaelle Peale, 1822"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/ae0793ac-8ace-6c4a-84d4-a33162ae6832/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/ae0793ac-8ace-6c4a-84d4-a33162ae6832/full/1686,/0/default.jpg",
+   "title": "The Combat of the Giaour and Hassan — Eugène Delacroix, 1826"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/31a2c319-1d47-4119-82c1-dbe8f9ed2e58/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/31a2c319-1d47-4119-82c1-dbe8f9ed2e58/full/!3840%2C2160/0/default.jpg",
+   "title": "Cliffs at Pourville — Claude Monet, 1882"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/f2b37bef-9caf-4f86-a6a2-72c5773e9267/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/f2b37bef-9caf-4f86-a6a2-72c5773e9267/full/!3840%2C2160/0/default.jpg",
+   "title": "Still Life with Bottle, Carafe, Bread, and Wine — Claude Monet, c. 1862/1863"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-13139-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-13139-001.jpg",
+   "title": "The Death of Socrates — Jacques Louis David, 1787"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/132e789c-27da-4f54-a68d-3e2b691a9448/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/132e789c-27da-4f54-a68d-3e2b691a9448/full/!3840%2C2160/0/default.jpg",
+   "title": "The Dogana and Santa Maria della Salute, Venice — Joseph Mallord William Turner, 1843"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/4f117b4f-4efe-4b2e-88e7-a01975003d95/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/4f117b4f-4efe-4b2e-88e7-a01975003d95/full/!3840%2C2160/0/default.jpg",
+   "title": "Approach to Venice — Joseph Mallord William Turner, 1844"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/ba4d7ead-bd10-e02d-6f5f-613050d7062e/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/ba4d7ead-bd10-e02d-6f5f-613050d7062e/full/1686,/0/default.jpg",
+   "title": "Henri Degas and His Niece Lucie Degas (The Artist's Uncle and Cousin) — Hilaire Germain Edgar Degas, 1875–76"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/2de9fbdc-308c-4bc1-b5f6-9619ef31f98f/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/2de9fbdc-308c-4bc1-b5f6-9619ef31f98f/full/!3840%2C2160/0/default.jpg",
+   "title": "Strawberries and Cream — Raphaelle Peale, 1816"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP226145.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP226145.jpg",
+   "title": "The Trojan Women Setting Fire to Their Fleet — Claude Lorrain (Claude Gellée), ca. 1643"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/579777b9-33fb-493e-8e2c-89b972019854/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/579777b9-33fb-493e-8e2c-89b972019854/full/!3840%2C2160/0/default.jpg",
+   "title": "Sainte-Adresse — Claude Monet, 1867"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/970feb51-ee9f-422f-a6ba-e13a3d708c4c/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/970feb51-ee9f-422f-a6ba-e13a3d708c4c/full/!3840%2C2160/0/default.jpg",
+   "title": "A Dessert — Raphaelle Peale, 1814"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/3757741d-cc7c-4b68-9d62-25734b4fbdab/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/3757741d-cc7c-4b68-9d62-25734b4fbdab/full/!3840%2C2160/0/default.jpg",
+   "title": "Spray of Flowers and Ferns — Titian Ramsay Peale, date unknown"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/ab3bbe10-cfa7-479b-86df-d13a476e975c/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/ab3bbe10-cfa7-479b-86df-d13a476e975c/full/!3840%2C2160/0/default.jpg",
+   "title": "Montagne Sainte-Victoire, from near Gardanne — Paul Cezanne, c. 1887"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/de9ed4a3-3aed-4e56-b4c0-8c64a6ca4cc5/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/de9ed4a3-3aed-4e56-b4c0-8c64a6ca4cc5/full/!3840%2C2160/0/default.jpg",
+   "title": "Flower Beds in Holland — Vincent van Gogh, c. 1883"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-29324-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-29324-001.jpg",
+   "title": "The Abduction of the Sabine Women — Nicolas Poussin, probably 1633–34"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/39d0fea8-ac4d-4cb1-a86f-98fb74543fae/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/39d0fea8-ac4d-4cb1-a86f-98fb74543fae/full/!3840%2C2160/0/default.jpg",
+   "title": "The Rape of Proserpine — Joseph Mallord William Turner, 1839"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/e69c25bb-f772-4ac2-966f-2954eb420a84/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/e69c25bb-f772-4ac2-966f-2954eb420a84/full/!3840%2C2160/0/default.jpg",
+   "title": "Venice: The Dogana and San Giorgio Maggiore — Joseph Mallord William Turner, 1834"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/c1e33e8d-ffe4-4d20-a267-87ffcf94f7ce/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/c1e33e8d-ffe4-4d20-a267-87ffcf94f7ce/full/!3840%2C2160/0/default.jpg",
+   "title": "Keelmen Heaving in Coals by Moonlight — Joseph Mallord William Turner, 1835"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-25466-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-25466-001.jpg",
+   "title": "Boating — Edouard Manet, 1874"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT1967.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT1967.jpg",
+   "title": "Young Ladies of the Village — Gustave Courbet, 1851–52"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/51c369a2-cc20-43f6-8262-25877c4377eb/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/51c369a2-cc20-43f6-8262-25877c4377eb/full/!3840%2C2160/0/default.jpg",
+   "title": "Farmhouse in Provence — Vincent van Gogh, 1888"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/957d7147-9e54-473f-bd03-79b84d327c59/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/957d7147-9e54-473f-bd03-79b84d327c59/full/!3840%2C2160/0/default.jpg",
+   "title": "Château Noir — Paul Cezanne, 1900/1904"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/caafa728-3985-436c-8bac-739ae4a06f65/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/caafa728-3985-436c-8bac-739ae4a06f65/full/!3840%2C2160/0/default.jpg",
+   "title": "Three Pears — Paul Cezanne, 1878/1879"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/b74be188-7a6a-4fc8-866e-55c4e11937c9/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/b74be188-7a6a-4fc8-866e-55c4e11937c9/full/!3840%2C2160/0/default.jpg",
+   "title": "Still Life of Oranges and Lemons with Blue Gloves — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP124093.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP124093.jpg",
+   "title": "Haystacks: Autumn — Jean-François Millet, ca. 1874"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/ff5b1370-fd8e-4289-855d-a5a662ce2397/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/ff5b1370-fd8e-4289-855d-a5a662ce2397/full/!3840%2C2160/0/default.jpg",
+   "title": "Philemon and Baucis — Rembrandt van Rijn, 1658"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/732faae9-f8fe-459b-b86e-1c6039024179/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/732faae9-f8fe-459b-b86e-1c6039024179/full/!3840%2C2160/0/default.jpg",
+   "title": "Breton Girls Dancing, Pont-Aven — Paul Gauguin, 1888"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/b479275a-4f8a-4702-83c2-9dcc4cbe60ce/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/b479275a-4f8a-4702-83c2-9dcc4cbe60ce/full/!3840%2C2160/0/default.jpg",
+   "title": "Green Wheat Fields, Auvers — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/f07617e8-43ad-4954-8223-4b40dce37061/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/f07617e8-43ad-4954-8223-4b40dce37061/full/!3840%2C2160/0/default.jpg",
+   "title": "The Olive Orchard — Vincent van Gogh, 1889"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/ff6189ad-1385-4bc5-b63e-6a568a7288aa/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/ff6189ad-1385-4bc5-b63e-6a568a7288aa/full/!3840%2C2160/0/default.jpg",
+   "title": "Landscape at Le Pouldu — Paul Gauguin, 1890"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/931a47ee-9891-4040-a5f0-0308c4e4c2c2/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/931a47ee-9891-4040-a5f0-0308c4e4c2c2/full/!3840%2C2160/0/default.jpg",
+   "title": "Brittany Landscape — Paul Gauguin, 1888"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/bef8c58d-15ae-4649-b2ff-ae0ead24714e/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/bef8c58d-15ae-4649-b2ff-ae0ead24714e/full/!3840%2C2160/0/default.jpg",
+   "title": "Roses — Vincent van Gogh, 1890"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-25460-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-25460-001.jpg",
+   "title": "A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon?) — Edgar Degas, 1865"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-31997-001-NEW.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-31997-001-NEW.jpg",
+   "title": "Two Men Contemplating the Moon — Caspar David Friedrich, ca. 1825–30"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/b9d543b3-e55a-490c-b72e-5b038071bc9c/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/b9d543b3-e55a-490c-b72e-5b038071bc9c/full/!3840%2C2160/0/default.jpg",
+   "title": "The Mill — Rembrandt van Rijn, 1645/1648"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-24113-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-24113-001.jpg",
+   "title": "Landscape with Travelers on a Woodland Path — Jan Brueghel the Elder, ca. 1607"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-27136-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-27136-001.jpg",
+   "title": "Wolf and Fox Hunt — Peter Paul Rubens, ca. 1616"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-25739-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-25739-001.jpg",
+   "title": "A Forest at Dawn with a Deer Hunt — Peter Paul Rubens, ca. 1635"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT2134.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT2134.jpg",
+   "title": "A Basket of Flowers — Jan Brueghel the Younger, probably 1620s"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/68452725-eba5-06e3-46d2-50c678a5d672/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/68452725-eba5-06e3-46d2-50c678a5d672/full/1686,/0/default.jpg",
+   "title": "Kitchen Scene — Diego Velázquez, 1618–20"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-19631-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-19631-001.jpg",
+   "title": "A Woodland Road with Travelers — Jan Brueghel the Elder, 1607"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-35674-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-35674-001.jpg",
+   "title": "Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848–1904) and Her Children, Georgette-Berthe (1872–1945) and Paul-Emile-Charles (1875–1895) — Auguste Renoir, 1878"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-22552-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-22552-001.jpg",
+   "title": "Bullfight in a Divided Ring — Goya (Francisco de Goya y Lucientes), ca. 1810"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/0729fbba-51e3-a2d7-6d4d-61c2be62af3f/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/0729fbba-51e3-a2d7-6d4d-61c2be62af3f/full/1686,/0/default.jpg",
+   "title": "Magnolias on Light Blue Velvet Cloth — Martin Johnson Heade, 1885–95"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/b553d1fe-da1f-dd9e-ff0f-c36fc22aac0e/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/b553d1fe-da1f-dd9e-ff0f-c36fc22aac0e/full/1686,/0/default.jpg",
+   "title": "The Garden of Palazzo Contarini dal Zaffo — Francesco Guardi, Late 1770s"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/a1dc6109-6e0c-7801-ebe8-8c95fec2c4e4/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/a1dc6109-6e0c-7801-ebe8-8c95fec2c4e4/full/1686,/0/default.jpg",
+   "title": "Landscape: Window Overlooking the Woods — Édouard Jean Vuillard, 1899"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-17460-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-17460-001.jpg",
+   "title": "A City on a Rock — Goya"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-24467-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-24467-001.jpg",
+   "title": "María Teresa (1638–1683), Infanta of Spain — Velázquez (Diego Rodríguez de Silva y Velázquez), 1651–54"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/237c25a2-6051-a8e7-1610-a01938d4deab/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/237c25a2-6051-a8e7-1610-a01938d4deab/full/1686,/0/default.jpg",
+   "title": "The Watermill with the Great Red Roof — Meindert Hobbema, c. 1665"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/78c80988-6524-cec7-c661-a4c0a706d06f/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/78c80988-6524-cec7-c661-a4c0a706d06f/full/1686,/0/default.jpg",
+   "title": "Woman at Her Toilette — Berthe Morisot, 1875–80"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/12086520-2e48-cc75-df86-916bb801e61f/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/12086520-2e48-cc75-df86-916bb801e61f/full/1686,/0/default.jpg",
+   "title": "Landscape with the Ruins of the Castle of Egmond — Jacob van Ruisdael, 1650–55"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/b5e701e6-b6f3-4622-9e2a-9bca9559bcc3/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/b5e701e6-b6f3-4622-9e2a-9bca9559bcc3/full/!3840%2C2160/0/default.jpg",
+   "title": "Yarmouth Jetty — John Constable, 1822"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/406b5d56-d196-4bb0-b2e0-5a2f6fd52d0a/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/406b5d56-d196-4bb0-b2e0-5a2f6fd52d0a/full/!3840%2C2160/0/default.jpg",
+   "title": "Breezing Up (A Fair Wind) — Winslow Homer, 1873-1876"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/f8fd76e9-c396-5678-36ed-6a348c904d27/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/f8fd76e9-c396-5678-36ed-6a348c904d27/full/1686,/0/default.jpg",
+   "title": "Paris Street; Rainy Day — Gustave Caillebotte, 1877"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/104fd57e-cd5f-4fa5-a31c-440dcd256ed6/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/104fd57e-cd5f-4fa5-a31c-440dcd256ed6/full/!3840%2C2160/0/default.jpg",
+   "title": "En route pour la pêche (Setting Out to Fish) — John Singer Sargent, 1878"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/6f169290-6717-4c01-9767-2f675230718d/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/6f169290-6717-4c01-9767-2f675230718d/full/!3840%2C2160/0/default.jpg",
+   "title": "Peaches on a Plate — Auguste Renoir, 1902/1905"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/9d96691b-10b2-44c9-8670-a642e0cd9ce2/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/9d96691b-10b2-44c9-8670-a642e0cd9ce2/full/!3840%2C2160/0/default.jpg",
+   "title": "El Rio de Luz (The River of Light) — Frederic Edwin Church, 1877"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/b4419dc5-cea3-4a69-9c48-60a896901ca1/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/b4419dc5-cea3-4a69-9c48-60a896901ca1/full/!3840%2C2160/0/default.jpg",
+   "title": "Charing Cross Bridge, London — Camille Pissarro, 1890"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/7408044a-5130-49b9-bf8e-5ef5133bad98/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/7408044a-5130-49b9-bf8e-5ef5133bad98/full/!3840%2C2160/0/default.jpg",
+   "title": "The Flirt — Winslow Homer, 1874"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/47966446-8944-44fa-9166-be2c68bbc30a/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/47966446-8944-44fa-9166-be2c68bbc30a/full/!3840%2C2160/0/default.jpg",
+   "title": "A View of the Mountain Pass Called the Notch of the White Mountains (Crawford Notch) — Thomas Cole, 1839"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/1f56dea6-546c-4576-9596-0bf20f1c60e5/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/1f56dea6-546c-4576-9596-0bf20f1c60e5/full/!3840%2C2160/0/default.jpg",
+   "title": "Sketch of a Cottage Yard — Winslow Homer, c. 1876"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/90779daf-f256-4f66-9305-ed27ab440cf3/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/90779daf-f256-4f66-9305-ed27ab440cf3/full/!3840%2C2160/0/default.jpg",
+   "title": "Mountain Landscape at Sunset — Jean Honoré Fragonard, c. 1765"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/ac936d8c-9ae1-491f-8848-421016c51c9b/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/ac936d8c-9ae1-491f-8848-421016c51c9b/full/!3840%2C2160/0/default.jpg",
+   "title": "Battersea Reach — James McNeill Whistler, c. 1863"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1965.233/1965.233_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1965.233/1965.233_print.jpg",
+   "title": "Twilight in the Wilderness — Frederic Edwin Church, 1860"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/e7c96521-c176-435a-a019-3b9f012742ce/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/e7c96521-c176-435a-a019-3b9f012742ce/full/!3840%2C2160/0/default.jpg",
+   "title": "Landscape with Merchants — Claude Lorrain, c. 1629"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/388d34c4-2515-480f-8184-424ed1a758a7/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/388d34c4-2515-480f-8184-424ed1a758a7/full/!3840%2C2160/0/default.jpg",
+   "title": "Beach in Normandy — Gustave Courbet, c. 1872/1875"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/fdfa01c4-7334-4a34-a1fa-64429773e96e/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/fdfa01c4-7334-4a34-a1fa-64429773e96e/full/!3840%2C2160/0/default.jpg",
+   "title": "Two Women Chatting by the Sea, St. Thomas — Camille Pissarro, 1856"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1961.39/1961.39_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1961.39/1961.39_print.jpg",
+   "title": "View of Florence — Thomas Cole, 1837"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1990.7/1990.7_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1990.7/1990.7_print.jpg",
+   "title": "The Lock at Pontoise — Camille Pissarro, 1872"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/30176908-83b2-4f53-9e84-1af98c8db759/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/30176908-83b2-4f53-9e84-1af98c8db759/full/!3840%2C2160/0/default.jpg",
+   "title": "Landscape, Ile-de-France — Camille Pissarro, 1873"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1917.1335/1917.1335_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1917.1335/1917.1335_print.jpg",
+   "title": "View of Schroon Mountain, Essex County, New York, After a Storm — Thomas Cole, 1838"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/6a166f0d-3095-4470-8d99-2cf160c9413b/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/6a166f0d-3095-4470-8d99-2cf160c9413b/full/!3840%2C2160/0/default.jpg",
+   "title": "Newport Mountain, Mount Desert — Frederic Edwin Church, 1851"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/dcde3408-0a60-4a75-9ff7-d4b86aa888f1/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/dcde3408-0a60-4a75-9ff7-d4b86aa888f1/full/!3840%2C2160/0/default.jpg",
+   "title": "At the Races — Edouard Manet, c. 1875"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/e5440a1c-a636-4f4f-a149-18c8bc6626b7/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/e5440a1c-a636-4f4f-a149-18c8bc6626b7/full/!3840%2C2160/0/default.jpg",
+   "title": "The Loge — Edgar Degas, c. 1883"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/c986c2b3-cb9f-4c57-a888-217eedc8330a/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/c986c2b3-cb9f-4c57-a888-217eedc8330a/full/!3840%2C2160/0/default.jpg",
+   "title": "Landscape at Vétheuil — Auguste Renoir, c. 1890"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1940.534/1940.534_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1940.534/1940.534_print.jpg",
+   "title": "Boats at Berck-sur-Mer — Édouard Manet, 1873"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/dc5b44e5-2145-4e4c-b700-28194dff91d7/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/dc5b44e5-2145-4e4c-b700-28194dff91d7/full/!3840%2C2160/0/default.jpg",
+   "title": "The Porta Portello, Padua — Canaletto, c. 1741/1742"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/f43020bc-c6cb-4225-9808-f95d854f5025/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/f43020bc-c6cb-4225-9808-f95d854f5025/full/!3840%2C2160/0/default.jpg",
+   "title": "The White Horse — John Constable, 1818-1819"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/6ca3d2cf-0738-4644-9b72-2c5fea4eeeb0/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/6ca3d2cf-0738-4644-9b72-2c5fea4eeeb0/full/!3840%2C2160/0/default.jpg",
+   "title": "Wapping — James McNeill Whistler, 1860-1864"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/94c31f42-4c02-483a-9d70-ee9d8534f4e5/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/94c31f42-4c02-483a-9d70-ee9d8534f4e5/full/!3840%2C2160/0/default.jpg",
+   "title": "Boats on a Beach, Etretat — Gustave Courbet, c. 1872/1875"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/bb8d8019-7d4b-4b27-8098-436ff7b1d3f6/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/bb8d8019-7d4b-4b27-8098-436ff7b1d3f6/full/!3840%2C2160/0/default.jpg",
+   "title": "Regatta at Argenteuil — Auguste Renoir, 1874"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/ff85b5dc-6632-465f-a147-a2077fda92cb/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/ff85b5dc-6632-465f-a147-a2077fda92cb/full/!3840%2C2160/0/default.jpg",
+   "title": "Odalisque — Auguste Renoir, 1870"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/352633bc-33db-4252-bb1b-d8ef9c03e572/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/352633bc-33db-4252-bb1b-d8ef9c03e572/full/!3840%2C2160/0/default.jpg",
+   "title": "Tornado in an American Forest — Thomas Cole, 1831"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/83544e9a-2499-4d42-aeb1-62dbc2c2392b/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/83544e9a-2499-4d42-aeb1-62dbc2c2392b/full/!3840%2C2160/0/default.jpg",
+   "title": "Cloud Study: Stormy Sunset — John Constable, 1821-1822"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/0dd57cd1-91db-4e04-a709-6fb236d266d1/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/0dd57cd1-91db-4e04-a709-6fb236d266d1/full/!3840%2C2160/0/default.jpg",
+   "title": "The Dancing Couple — Jan Steen, 1663"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/b43cb1f3-cf38-4a59-ac3c-b8e8db2acb9b/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/b43cb1f3-cf38-4a59-ac3c-b8e8db2acb9b/full/!3840%2C2160/0/default.jpg",
+   "title": "Queen Zenobia Addressing Her Soldiers — Giovanni Battista Tiepolo, 1725/1730"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/5e7297e6-b449-40cf-b6f6-3b5e468074f3/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/5e7297e6-b449-40cf-b6f6-3b5e468074f3/full/!3840%2C2160/0/default.jpg",
+   "title": "The Trap — Henri de Toulouse-Lautrec, 1880"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/40bb6453-0326-4377-8ffd-872226a0e5d8/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/40bb6453-0326-4377-8ffd-872226a0e5d8/full/!3840%2C2160/0/default.jpg",
+   "title": "Northern Landscape, Spring — Caspar David Friedrich, c. 1825"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-21027-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-21027-001.jpg",
+   "title": "The Third-Class Carriage — Honoré Daumier, 1864"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_print.jpg",
+   "title": "Hunting near Hartenfels Castle — Lucas Cranach the Elder, 1540"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/3f119583-f306-4b54-a3c4-e2a1978a3cf7/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/3f119583-f306-4b54-a3c4-e2a1978a3cf7/full/!3840%2C2160/0/default.jpg",
+   "title": "Hampton Court Green — Camille Pissarro, 1891"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/10dcd16f-7fc6-4ac4-a93c-f77be29b39ec/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/10dcd16f-7fc6-4ac4-a93c-f77be29b39ec/full/!3840%2C2160/0/default.jpg",
+   "title": "Tamaca Palms — Frederic Edwin Church, 1854"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/c49fa4a0-1e3a-4038-b7dd-ad9036146e73/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/c49fa4a0-1e3a-4038-b7dd-ad9036146e73/full/!3840%2C2160/0/default.jpg",
+   "title": "Wivenhoe Park, Essex — John Constable, 1816"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/619045a2-672b-4e41-bf0d-f87633686d3b/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/619045a2-672b-4e41-bf0d-f87633686d3b/full/!3840%2C2160/0/default.jpg",
+   "title": "Entrance to the Grand Canal from the Molo, Venice — Canaletto, 1742/1744"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/6f7521dc-a2a8-4c9f-8206-f3db66eccb86/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/6f7521dc-a2a8-4c9f-8206-f3db66eccb86/full/!3840%2C2160/0/default.jpg",
+   "title": "The Judgment of Paris — Claude Lorrain, 1645/1646"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/e0a3e22c-e07f-4bcd-bf5e-281ae150093c/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/e0a3e22c-e07f-4bcd-bf5e-281ae150093c/full/!3840%2C2160/0/default.jpg",
+   "title": "Still Life with Melon and Peaches — Edouard Manet, c. 1866"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/365b5dfe-d315-4c52-9fed-e68b307f9ac0/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/365b5dfe-d315-4c52-9fed-e68b307f9ac0/full/!3840%2C2160/0/default.jpg",
+   "title": "The Races — Edgar Degas, 1871-1872"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/d29a9fab-00cd-4f39-868c-69cbe2d61c72/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/d29a9fab-00cd-4f39-868c-69cbe2d61c72/full/!3840%2C2160/0/default.jpg",
+   "title": "La Grotte de la Loue — Gustave Courbet, 1864"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/cc9782fa-54f6-4963-96c9-da116a03450e/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/cc9782fa-54f6-4963-96c9-da116a03450e/full/!3840%2C2160/0/default.jpg",
+   "title": "Fruit, Jug, and a Glass — Jean Siméon Chardin, c. 1726/1728"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/5aabd016-748d-4f81-855d-7963dc5a62b4/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/5aabd016-748d-4f81-855d-7963dc5a62b4/full/!3840%2C2160/0/default.jpg",
+   "title": "The Dance Class — Edgar Degas, c. 1873"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/fa1013ab-042d-4b6b-8b29-cc2eac0b4dc1/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/fa1013ab-042d-4b6b-8b29-cc2eac0b4dc1/full/!3840%2C2160/0/default.jpg",
+   "title": "Giovanni Borgherini and His Tutor — Giorgione"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/aca3980f-d5bc-44cb-940d-791f9e8efc88/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/aca3980f-d5bc-44cb-940d-791f9e8efc88/full/!3840%2C2160/0/default.jpg",
+   "title": "Madame Camus — Edgar Degas, 1869/1870"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1946.73/1946.73_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1946.73/1946.73_print.jpg",
+   "title": "Italian Landscape — Claude Lorrain, c. 1630"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/482e9978-5e15-4947-bf8b-67275347b13d/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/482e9978-5e15-4947-bf8b-67275347b13d/full/!3840%2C2160/0/default.jpg",
+   "title": "Simplon Pass — John Singer Sargent, 1911"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1941.14/1941.14_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1941.14/1941.14_print.jpg",
+   "title": "Roses in a Vase — Pierre-Auguste Renoir, c. 1890"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/598c115e-1b8d-4bfa-8aeb-6a60430e6f05/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/598c115e-1b8d-4bfa-8aeb-6a60430e6f05/full/!3840%2C2160/0/default.jpg",
+   "title": "Hussars — Henri de Toulouse-Lautrec, 1878"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/3df49ea6-27c1-4bf6-a122-3e996abc5a5b/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/3df49ea6-27c1-4bf6-a122-3e996abc5a5b/full/!3840%2C2160/0/default.jpg",
+   "title": "Wild Olive Tree Roots, Valldemosa, Majorca — John Singer Sargent, 1908"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/d12d7b5d-6e51-4e5a-af84-e55067bffc51/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/d12d7b5d-6e51-4e5a-af84-e55067bffc51/full/!3840%2C2160/0/default.jpg",
+   "title": "Tiger and Snake — Eugène Delacroix, 1862"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/1e290982-307d-4f51-b064-03ec7abdf448/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/1e290982-307d-4f51-b064-03ec7abdf448/full/!3840%2C2160/0/default.jpg",
+   "title": "The Little Schoolmistress — Jean Siméon Chardin, after 1740"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/7880abec-7989-4456-81fc-b2d6f3742de8/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/7880abec-7989-4456-81fc-b2d6f3742de8/full/!3840%2C2160/0/default.jpg",
+   "title": "The Visit to the Nursery — Jean Honoré Fragonard, c. 1775"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/5983913c-1ece-4631-9b32-f7b450695dc1/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/5983913c-1ece-4631-9b32-f7b450695dc1/full/!3840%2C2160/0/default.jpg",
+   "title": "Still Life with a White Mug — Jean Siméon Chardin, c. 1764"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/8cdc812d-5db0-63a1-8579-eb64fc6884ca/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/8cdc812d-5db0-63a1-8579-eb64fc6884ca/full/1686,/0/default.jpg",
+   "title": "Venetian Glass Workers — John Singer Sargent, 1880–82"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/95f1ff73-c4e9-45d4-ae3a-79837c4926d8/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/95f1ff73-c4e9-45d4-ae3a-79837c4926d8/full/!3840%2C2160/0/default.jpg",
+   "title": "Tropical Forest with Monkeys — Henri Rousseau, 1910"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1966.13/1966.13_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1966.13/1966.13_print.jpg",
+   "title": "Antiochus and Stratonice — Jean-Auguste-Dominique Ingres, c. 1838"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/65c2cad5-0058-4f1f-814b-f9e4e52f17c2/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/65c2cad5-0058-4f1f-814b-f9e4e52f17c2/full/!3840%2C2160/0/default.jpg",
+   "title": "Two Studies of an Indian from Calcutta, Seated and Standing — Eugène Delacroix, c. 1823/1824"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/9aeed8f9-50ef-43b0-b006-feaa192fd878/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/9aeed8f9-50ef-43b0-b006-feaa192fd878/full/!3840%2C2160/0/default.jpg",
+   "title": "Two Studies of a Standing Indian from Calcutta — Eugène Delacroix, c. 1823/1824"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/5888c23a-635f-396a-117b-2223032c0201/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/5888c23a-635f-396a-117b-2223032c0201/full/1686,/0/default.jpg",
+   "title": "Coast Scene, Bathers — James McNeill Whistler, 1884–85"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/37f802ca-7831-14d6-82c6-060d825baabd/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/37f802ca-7831-14d6-82c6-060d825baabd/full/1686,/0/default.jpg",
+   "title": "Trouville (Grey and Green, the Silver Sea) — James McNeill Whistler, 1865"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/174d294f-d2bd-4319-aada-9f217f2541ed/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/174d294f-d2bd-4319-aada-9f217f2541ed/full/!3840%2C2160/0/default.jpg",
+   "title": "Pavement, Cairo — John Singer Sargent, 1891"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/56de693a-9c4c-4777-aaa0-fc7052b836e1/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/56de693a-9c4c-4777-aaa0-fc7052b836e1/full/!3840%2C2160/0/default.jpg",
+   "title": "The Italian Comedians — Antoine Watteau, probably 1720"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/e85f4ab8-8849-4033-85e8-0ef62cd1f533/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/e85f4ab8-8849-4033-85e8-0ef62cd1f533/full/!3840%2C2160/0/default.jpg",
+   "title": "Still Life with Game — Jean Siméon Chardin, probably 1750s"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1980.37/1980.37_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1980.37/1980.37_print.jpg",
+   "title": "Kitchen Utensils with Leeks, Fish, and Eggs — Jean-Siméon Chardin, c. 1734"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/4d2eeeeb-817c-2b00-68e8-4f4c75f7f061/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/4d2eeeeb-817c-2b00-68e8-4f4c75f7f061/full/1686,/0/default.jpg",
+   "title": "Armida Abandoned by Rinaldo — Giovanni Battista Tiepolo, c. 1742–45"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/1623c4af-9ac2-fd80-9e73-05f7d402c6bd/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/1623c4af-9ac2-fd80-9e73-05f7d402c6bd/full/1686,/0/default.jpg",
+   "title": "Rinaldo and Armida in Her Garden — Giovanni Battista Tiepolo, c. 1742–45"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1929.951/1929.951_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1929.951/1929.951_print.jpg",
+   "title": "Outskirts of Paris — Henri Rousseau, c. 1897–1905"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1916.1032/1916.1032_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1916.1032/1916.1032_print.jpg",
+   "title": "Greek Cavalry Men Resting in Forest — Eugène Delacroix, 1858"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/f6eddea6-5789-b6f9-315c-50a08a7c4adc/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/f6eddea6-5789-b6f9-315c-50a08a7c4adc/full/1686,/0/default.jpg",
+   "title": "Fête champêtre (Pastoral Gathering) — Jean Antoine Watteau, 1718–21"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/3826e366-e82a-e853-12e4-b303a1618103/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/3826e366-e82a-e853-12e4-b303a1618103/full/1686,/0/default.jpg",
+   "title": "Sawmill, Outskirts of Paris — Henri Rousseau, c. 1893/95"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/3e005f8a-d37f-871b-15bb-89756f1ed2e9/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/3e005f8a-d37f-871b-15bb-89756f1ed2e9/full/1686,/0/default.jpg",
+   "title": "Fruits of the Midi — Pierre-Auguste Renoir, 1881"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DT8976.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DT8976.jpg",
+   "title": "A Dance in the Country — Giovanni Domenico Tiepolo, ca. 1755"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/Wrightsman21.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/Wrightsman21.jpg",
+   "title": "Warwick Castle — Canaletto (Giovanni Antonio Canal), 1748"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-27909-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-27909-001.jpg",
+   "title": "View of La Crescenza — Claude Lorrain (Claude Gellée), 1648–50"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/1a1b74fe-ff2a-8991-0581-5d420f0b840e/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/1a1b74fe-ff2a-8991-0581-5d420f0b840e/full/1686,/0/default.jpg",
+   "title": "Lunch at the Restaurant Fournaise (The Rowers' Lunch) — Pierre-Auguste Renoir, 1875"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/26e1c560-acca-3148-46dc-c144ac22bd3e/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/26e1c560-acca-3148-46dc-c144ac22bd3e/full/1686,/0/default.jpg",
+   "title": "Near the Lake — Pierre-Auguste Renoir, 1879–80"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/02bc3896-bc28-57bd-c829-cc4de184c7a8/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/02bc3896-bc28-57bd-c829-cc4de184c7a8/full/1686,/0/default.jpg",
+   "title": "Hampstead, Stormy Sky — Style of John Constable, 1814"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/7f1ea423-7538-3bc7-3d4a-0766522ab62f/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/7f1ea423-7538-3bc7-3d4a-0766522ab62f/full/1686,/0/default.jpg",
+   "title": "The Family Concert — Jan Steen, 1666"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP123844.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP123844.jpg",
+   "title": "The Ford — Claude Lorrain (Claude Gellée), possibly 1636"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-1009-001.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-1009-001.jpg",
+   "title": "The Stolen Kiss — Jean Honoré Fragonard, ca. 1760"
+  },
+  {
+   "url-1080": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-013.jpg",
+   "url-4K": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-013.jpg",
+   "title": "Sunrise — Claude Lorrain (Claude Gellée), possibly 1646–47"
+  }
+ ]
+}

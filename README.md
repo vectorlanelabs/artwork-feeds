@@ -9,21 +9,24 @@ museum feeds. The Wallside feed is screened less carefully (see below).
 
 ## Feeds
 
+Give Aerial Views the `entries.json` link: it shows each work's title and artist. The
+matching `.csv` files hold the same lists, but Aerial Views does not display their captions.
+
 | Feed | Works | URL |
 |---|---|---|
-| Everything, deduplicated | 884 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/mixed.csv` |
-| Classical landscapes (1500–1900) | 200 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/landscapes.csv` |
-| Impressionism and its circle | 197 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/impressionism.csv` |
-| Notable paintings across movements | 174 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/masterpieces.csv` |
-| Seascapes and ships | 126 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/seascapes.csv` |
-| Rijksmuseum, Amsterdam | 193 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/rijksmuseum.csv` |
-| Van Gogh | 55 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/vangogh.csv` |
-| Japanese paintings and prints | 99 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/japanese.csv` |
-| Winter and snow | 43 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/winter.csv` |
+| Everything, deduplicated | 884 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/tv/mixed/entries.json` |
+| Classical landscapes (1500–1900) | 200 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/tv/landscapes/entries.json` |
+| Impressionism and its circle | 197 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/tv/impressionism/entries.json` |
+| Notable paintings across movements | 174 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/tv/masterpieces/entries.json` |
+| Seascapes and ships | 126 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/tv/seascapes/entries.json` |
+| Rijksmuseum, Amsterdam | 193 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/tv/rijksmuseum/entries.json` |
+| Van Gogh | 55 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/tv/vangogh/entries.json` |
+| Japanese paintings and prints | 99 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/tv/japanese/entries.json` |
+| Winter and snow | 43 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/tv/winter/entries.json` |
 
 ### Wallside feed (not part of `mixed.csv`)
 
-`https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/wallside.csv` has 364 works
+`https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/tv/wallside/entries.json` has 364 works
 collected from [Wallside](https://thewallside.com). It differs from the feeds above:
 
 - The images are on Wallside's servers, not a museum's, and may stop loading.
@@ -40,7 +43,7 @@ Institute of Chicago links and silently skip those works.
 1. Open Aerial Views settings, then **Sources → Custom feeds**.
 2. Turn on **Use custom feeds**.
 3. Select **Feed URLs** and enter one URL from the table. To use several, separate
-   them with commas. `mixed.csv` already contains all the museum feeds, so there is
+   them with commas. The Everything feed already contains all the museum feeds, so there is
    no need to add those alongside it.
 4. Wait for the "Validation successful" message with the photo count.
 
@@ -107,8 +110,8 @@ python3 scripts/favorites.py
 ```
 
 Click the works you love, press **Copy command** and run it. That writes
-`favorites.csv`. Commit and push it, and add this as a feed:
-`https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/favorites.csv`
+`favorites.csv`. Open the Artwork Feeds app (which publishes the TV copy), then add:
+`https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/tv/favorites/entries.json`
 
 ## Regenerating
 

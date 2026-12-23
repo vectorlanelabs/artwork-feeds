@@ -100,6 +100,20 @@ def write_list(name, entries):
     save(ROOT / f"{name}.csv", feed_text((r["url"], r["description"]) for r in entries))
 
 
+def write_tv_feeds():
+    """A JSON copy of every feed for the TV: Aerial Views shows a photo's title from JSON, not from CSV."""
+    names = {p.stem for p in ROOT.glob("*.csv")}
+    for name in names:
+        photos = [{"url-1080": r["url"], "url-4K": r["url"], "title": r["description"]}
+                  for r in rows(ROOT / f"{name}.csv")]
+        folder = ROOT / "tv" / name
+        folder.mkdir(parents=True, exist_ok=True)
+        save(folder / "entries.json", json.dumps({"photos": photos}, ensure_ascii=False, indent=1) + "\n")
+    for folder in (ROOT / "tv").glob("*"):
+        if folder.name not in names:
+            shutil.rmtree(folder)
+
+
 def work_id(url, catalog):
     for r in catalog:
         if r["image_url"] == url:
@@ -176,7 +190,8 @@ def git(*args, check=True):
 
 def data_paths():
     paths = [p.name for p in ROOT.glob("*.csv")] + ["data/catalog.csv", "scripts/exclude.txt"]
-    deleted = git("ls-files", "--deleted", "--", "*.csv").splitlines()
+    paths += [str(p.relative_to(ROOT)) for p in ROOT.glob("tv/*/entries.json")]
+    deleted = git("ls-files", "--deleted", "--", "*.csv", "tv").splitlines()
     return [p for p in paths if (ROOT / p).exists()] + deleted
 
 
@@ -197,6 +212,7 @@ def sync():
         status["sync"] = "Syncing to GitHub…"
         try:
             with files:
+                write_tv_feeds()
                 paths, done = data_paths(), list(dict.fromkeys(changes))
                 git("add", "--", *paths)
                 if git("diff", "--cached", "--name-only", "--", *paths):
@@ -280,7 +296,7 @@ def state():
     for name in [*NAMES, *custom_feeds()]:
         if (ROOT / f"{name}.csv").exists():
             feeds.append({"id": name, "name": title(name), "custom": name not in NAMES, "count": len(rows(ROOT / f"{name}.csv")),
-                          "link": f"https://raw.githubusercontent.com/{found[1]}/main/{name}.csv" if found else "",
+                          "link": f"https://raw.githubusercontent.com/{found[1]}/main/tv/{name}/entries.json" if found else "",
                           "target": build.TARGETS.get(name, 0)})
     return {"feeds": feeds, **status}
 

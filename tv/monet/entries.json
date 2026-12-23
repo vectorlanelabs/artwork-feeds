@@ -1,0 +1,229 @@
+{
+ "photos": [
+  {
+   "url-1080": "https://api.nga.gov/iiif/0b9cefb5-1ee4-401a-8154-8d4039191a28/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/0b9cefb5-1ee4-401a-8154-8d4039191a28/full/!3840%2C2160/0/default.jpg",
+   "title": "The Japanese Footbridge — Claude Monet, 1899"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/23a7bb39-d6da-4cf4-8961-7e743fd39aba/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/23a7bb39-d6da-4cf4-8961-7e743fd39aba/full/!3840%2C2160/0/default.jpg",
+   "title": "Interior, after Dinner — Claude Monet, 1868/1869"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/31a2c319-1d47-4119-82c1-dbe8f9ed2e58/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/31a2c319-1d47-4119-82c1-dbe8f9ed2e58/full/!3840%2C2160/0/default.jpg",
+   "title": "Cliffs at Pourville — Claude Monet, 1882"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/36bd94fc-291f-43cb-9fd4-7b391fe3f0e5/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/36bd94fc-291f-43cb-9fd4-7b391fe3f0e5/full/!3840%2C2160/0/default.jpg",
+   "title": "Morning Haze — Claude Monet, 1888"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/4196f97b-1edb-4fae-aa9f-882afe35978b/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/4196f97b-1edb-4fae-aa9f-882afe35978b/full/!3840%2C2160/0/default.jpg",
+   "title": "The Artist's Garden in Argenteuil (A Corner of the Garden with Dahlias) — Claude Monet, 1873"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/579777b9-33fb-493e-8e2c-89b972019854/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/579777b9-33fb-493e-8e2c-89b972019854/full/!3840%2C2160/0/default.jpg",
+   "title": "Sainte-Adresse — Claude Monet, 1867"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/5dd2009f-7782-43d8-9892-be5733d8f43b/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/5dd2009f-7782-43d8-9892-be5733d8f43b/full/!3840%2C2160/0/default.jpg",
+   "title": "Banks of the Seine, Vétheuil — Claude Monet, 1880"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/5f0f2f71-1428-4fc7-a951-0fab4fe39ffd/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/5f0f2f71-1428-4fc7-a951-0fab4fe39ffd/full/!3840%2C2160/0/default.jpg",
+   "title": "Waterloo Bridge, Gray Day — Claude Monet, 1903"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/73069488-cbc0-412b-a9fd-8094e24e2915/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/73069488-cbc0-412b-a9fd-8094e24e2915/full/!3840%2C2160/0/default.jpg",
+   "title": "Ships Riding on the Seine at Rouen — Claude Monet, 1872/1873"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/7372b15a-3830-43bf-8c41-4836619312b7/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/7372b15a-3830-43bf-8c41-4836619312b7/full/!3840%2C2160/0/default.jpg",
+   "title": "The Bridge at Argenteuil — Claude Monet, 1874"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/823405e0-599f-4fd8-ae71-4d901edc36b0/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/823405e0-599f-4fd8-ae71-4d901edc36b0/full/!3840%2C2160/0/default.jpg",
+   "title": "Bridge at Argenteuil on a Gray Day — Claude Monet, c. 1876"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/98e60cb0-0cd5-42ec-8e2f-373104b12e3f/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/98e60cb0-0cd5-42ec-8e2f-373104b12e3f/full/!3840%2C2160/0/default.jpg",
+   "title": "The Willows — Claude Monet, 1880"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/9b536eb8-6b53-42d5-aa3c-5e8b02f0b37a/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/9b536eb8-6b53-42d5-aa3c-5e8b02f0b37a/full/!3840%2C2160/0/default.jpg",
+   "title": "The Seine at Giverny — Claude Monet, 1897"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/a7858589-5528-4273-bb1a-638c6a3caca7/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/a7858589-5528-4273-bb1a-638c6a3caca7/full/!3840%2C2160/0/default.jpg",
+   "title": "Waterloo Bridge, London, at Dusk — Claude Monet, 1904"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/b580ff1e-a8d3-4361-b8c1-1bb6726cf2f9/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/b580ff1e-a8d3-4361-b8c1-1bb6726cf2f9/full/!3840%2C2160/0/default.jpg",
+   "title": "Madame Monet and Her Son — Auguste Renoir, 1874"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/c6780a7f-2720-433c-9562-552c996c6d04/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/c6780a7f-2720-433c-9562-552c996c6d04/full/!3840%2C2160/0/default.jpg",
+   "title": "Argenteuil — Claude Monet, c. 1872"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/e5c0853d-e3ac-49c2-884e-c0ac3b0af597/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/e5c0853d-e3ac-49c2-884e-c0ac3b0af597/full/!3840%2C2160/0/default.jpg",
+   "title": "Waterloo Bridge, London, at Sunset — Claude Monet, 1904"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/f2b37bef-9caf-4f86-a6a2-72c5773e9267/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/f2b37bef-9caf-4f86-a6a2-72c5773e9267/full/!3840%2C2160/0/default.jpg",
+   "title": "Still Life with Bottle, Carafe, Bread, and Wine — Claude Monet, c. 1862/1863"
+  },
+  {
+   "url-1080": "https://api.nga.gov/iiif/f339a180-c87a-446b-8605-060f7b53f1a3/full/!3840%2C2160/0/default.jpg",
+   "url-4K": "https://api.nga.gov/iiif/f339a180-c87a-446b-8605-060f7b53f1a3/full/!3840%2C2160/0/default.jpg",
+   "title": "Palazzo da Mula, Venice — Claude Monet, 1908"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/07d8dd31-d44b-85aa-ab09-ca51ee86f631/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/07d8dd31-d44b-85aa-ab09-ca51ee86f631/full/1686,/0/default.jpg",
+   "title": "Sandvika, Norway — Claude Monet, 1895"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/2765aee9-3d78-ec6c-5c66-a1d9dc8173f6/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/2765aee9-3d78-ec6c-5c66-a1d9dc8173f6/full/1686,/0/default.jpg",
+   "title": "Rocks at Port-Goulphar, Belle-Île — Claude Monet, 1886"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/27c1d720-8ca5-79a4-5e51-530bf75c1591/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/27c1d720-8ca5-79a4-5e51-530bf75c1591/full/1686,/0/default.jpg",
+   "title": "Stack of Wheat — Claude Monet, 1890–91"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/2b30e687-4526-f487-cedc-448b3188fd19/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/2b30e687-4526-f487-cedc-448b3188fd19/full/1686,/0/default.jpg",
+   "title": "The Customs House at Varengeville — Claude Monet, 1897"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/4c364c64-2108-4e19-5fc5-1ab26ba924a7/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/4c364c64-2108-4e19-5fc5-1ab26ba924a7/full/1686,/0/default.jpg",
+   "title": "Stacks of Wheat (End of Day, Autumn) — Claude Monet, 1890–91"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/4d1b3ad0-14db-0d21-ad9f-17abb8bdfbb5/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/4d1b3ad0-14db-0d21-ad9f-17abb8bdfbb5/full/1686,/0/default.jpg",
+   "title": "Bordighera — Claude Monet, 1884"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/64c38f6d-f0d5-b553-a27e-3552550f351a/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/64c38f6d-f0d5-b553-a27e-3552550f351a/full/1686,/0/default.jpg",
+   "title": "Venice, Palazzo Dario — Claude Monet, 1908"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/66f95ea3-a11a-1cf4-6599-d0a49bb25744/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/66f95ea3-a11a-1cf4-6599-d0a49bb25744/full/1686,/0/default.jpg",
+   "title": "On the Bank of the Seine, Bennecourt — Claude Monet, 1868"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/6f61a6fc-dcd8-e801-0ad8-5f7e561d91b6/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/6f61a6fc-dcd8-e801-0ad8-5f7e561d91b6/full/1686,/0/default.jpg",
+   "title": "Waterloo Bridge, Gray Weather — Claude Monet, 1900"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/7a23ad22-2044-6d7d-6315-9b101dadc559/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/7a23ad22-2044-6d7d-6315-9b101dadc559/full/1686,/0/default.jpg",
+   "title": "Water Lily Pond — Claude Monet, 1917–19"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/7d533ed4-ff54-fa2c-64f4-2b16bfbb5880/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/7d533ed4-ff54-fa2c-64f4-2b16bfbb5880/full/1686,/0/default.jpg",
+   "title": "The Artist's House at Argenteuil — Claude Monet, 1873"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/827d02ef-6765-9728-c07e-52ad22b73fd3/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/827d02ef-6765-9728-c07e-52ad22b73fd3/full/1686,/0/default.jpg",
+   "title": "Waterloo Bridge, Sunlight Effect — Claude Monet, 1903"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/8bd40b36-43ea-8b02-d76a-b325962b86db/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/8bd40b36-43ea-8b02-d76a-b325962b86db/full/1686,/0/default.jpg",
+   "title": "Stack of Wheat (Thaw, Sunset) — Claude Monet, 1890–91"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/95be2572-b53d-8e7b-abc9-10eb48d4fa5d/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/95be2572-b53d-8e7b-abc9-10eb48d4fa5d/full/1686,/0/default.jpg",
+   "title": "The Beach at Sainte-Adresse — Claude Monet, 1867"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/a38e2828-ec6f-ece1-a30f-70243449197b/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/a38e2828-ec6f-ece1-a30f-70243449197b/full/1686,/0/default.jpg",
+   "title": "Stacks of Wheat (End of Summer) — Claude Monet, 1890–91"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/b0effb1c-ff23-bbaa-f809-9fd94e31c1a0/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/b0effb1c-ff23-bbaa-f809-9fd94e31c1a0/full/1686,/0/default.jpg",
+   "title": "Cliff Walk at Pourville — Claude Monet, 1882"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/be0d3e50-a600-6f33-ea8f-16a34d892442/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/be0d3e50-a600-6f33-ea8f-16a34d892442/full/1686,/0/default.jpg",
+   "title": "Stacks of Wheat (Sunset, Snow Effect) — Claude Monet, 1890–91"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/c12058f4-188f-c6ed-f0fe-52b32acfb296/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/c12058f4-188f-c6ed-f0fe-52b32acfb296/full/1686,/0/default.jpg",
+   "title": "Apples and Grapes — Claude Monet, 1880"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/db94c894-a24c-c2e0-9db9-0506567a0152/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/db94c894-a24c-c2e0-9db9-0506567a0152/full/1686,/0/default.jpg",
+   "title": "Poppy Field (Giverny) — Claude Monet, 1890–91"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/e9179922-f68d-34c5-481d-abf49e046863/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/e9179922-f68d-34c5-481d-abf49e046863/full/1686,/0/default.jpg",
+   "title": "Charing Cross Bridge, London — Claude Monet, 1901"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/eaf98472-70cc-0005-c2c9-6109f549f24a/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/eaf98472-70cc-0005-c2c9-6109f549f24a/full/1686,/0/default.jpg",
+   "title": "Boats on the Beach at Étretat — Claude Monet, 1885"
+  },
+  {
+   "url-1080": "https://www.artic.edu/iiif/2/ec1f6262-09c2-8f7e-baa9-9c0b267337ff/full/1686,/0/default.jpg",
+   "url-4K": "https://www.artic.edu/iiif/2/ec1f6262-09c2-8f7e-baa9-9c0b267337ff/full/1686,/0/default.jpg",
+   "title": "The Petite Creuse River — Claude Monet, 1889"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_print.jpg",
+   "title": "Gardener's House at Antibes — Claude Monet, 1888"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1947.196/1947.196_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1947.196/1947.196_print.jpg",
+   "title": "Low Tide at Pourville, near Dieppe, 1882 — Claude Monet, 1882"
+  },
+  {
+   "url-1080": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_print.jpg",
+   "url-4K": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_print.jpg",
+   "title": "Water Lilies (Agapanthus) — Claude Monet, c. 1915–26"
+  },
+  {
+   "url-1080": "https://iiif.micr.io/VPrnZ/full/%213840%2C3840/0/default.jpg",
+   "url-4K": "https://iiif.micr.io/VPrnZ/full/%213840%2C3840/0/default.jpg",
+   "title": "La Corniche near Monaco — Claude Monet, 1884"
+  }
+ ]
+}
