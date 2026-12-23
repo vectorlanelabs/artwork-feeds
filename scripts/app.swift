@@ -114,16 +114,23 @@ struct Thumbnail: View {
         ZStack {
             Color.black
             if let image { Image(nsImage: image).resizable().scaledToFit() }
-            else if failed { Image(systemName: "photo.badge.exclamationmark").foregroundStyle(.secondary) }
+            else if failed { Image(systemName: "photo.badge.exclamationmark").foregroundStyle(.white) }
             else { ProgressView().controlSize(.small) }
         }
         .frame(height: 170)
+        .environment(\.colorScheme, .dark)  // keeps the spinner visible on black
         .task(id: address) {
             if let saved = thumbnails.object(forKey: address as NSString) { image = saved; return }
             image = nil
             failed = false
-            guard let url = URL(string: address), let (data, _) = try? await URLSession.shared.data(from: url),
-                  let source = CGImageSourceCreateWithData(data as CFData, nil),
+            guard let url = URL(string: address), let (data, response) = try? await URLSession.shared.data(from: url)
+            else { failed = !Task.isCancelled; return }
+            if let status = (response as? HTTPURLResponse)?.statusCode, status != 200 {
+                URLCache.shared.removeCachedResponse(for: URLRequest(url: url))  // ask again next time
+                failed = true
+                return
+            }
+            guard let source = CGImageSourceCreateWithData(data as CFData, nil),
                   let small = CGImageSourceCreateThumbnailAtIndex(source, 0, [
                       kCGImageSourceCreateThumbnailFromImageAlways: true,
                       kCGImageSourceThumbnailMaxPixelSize: 600] as CFDictionary)
