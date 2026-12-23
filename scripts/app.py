@@ -335,9 +335,17 @@ def install():
     # without a target the compiler may build for a newer macOS than this one
     subprocess.run(["swiftc", "-O", "-parse-as-library", "-target", f"{platform.machine()}-apple-macosx14.0", str(ROOT / "scripts" / "app.swift"),
                     "-o", str(app / "Contents" / "MacOS" / "ArtworkFeeds")], check=True)
+    iconset = app / "Contents" / "Resources" / "icon.iconset"
+    iconset.mkdir(parents=True)
+    for size in (16, 32, 128, 256, 512):
+        for scale, suffix in ((1, ""), (2, "@2x")):
+            subprocess.run(["sips", "-z", str(size * scale), str(size * scale), str(ROOT / "scripts" / "icon.png"),
+                            "--out", str(iconset / f"icon_{size}x{size}{suffix}.png")], check=True, capture_output=True)
+    subprocess.run(["iconutil", "-c", "icns", str(iconset), "-o", str(iconset.parent / "icon.icns")], check=True)
+    shutil.rmtree(iconset)
     (app / "Contents" / "Info.plist").write_bytes(plistlib.dumps({
         "CFBundleName": "Artwork Feeds", "CFBundleIdentifier": "local.artwork-feeds",
-        "CFBundleExecutable": "ArtworkFeeds", "CFBundlePackageType": "APPL", "NSHighResolutionCapable": True,
+        "CFBundleExecutable": "ArtworkFeeds", "CFBundlePackageType": "APPL", "CFBundleIconFile": "icon", "NSHighResolutionCapable": True,
         # apps started from Finder get a minimal PATH, so keep the one that works now
         "Python": sys.executable, "Script": str(ROOT / "scripts" / "app.py"), "Path": os.environ["PATH"]}))
     subprocess.run(["codesign", "--force", "--sign", "-", str(app)], check=True)
