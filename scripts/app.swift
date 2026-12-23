@@ -1,13 +1,13 @@
 // The Artwork Feeds window. All file and GitHub work is done by app.py.
 import SwiftUI
 
-struct Feed: Decodable, Identifiable, Hashable { let id, name, link: String; let count, target: Int }
+struct Feed: Decodable, Identifiable, Hashable { let id, name, link: String; let count, target: Int; let custom: Bool }
 struct Work: Decodable, Identifiable { let url, caption, thumb: String; var favorite: Bool; var id: String { url } }
 struct Reply: Decodable {
     let id: Int
     var feeds: [Feed]?
     var works: [Work]?
-    var sync, job: String?
+    var sync, job, created, problem: String?
     var busy: Bool?
     var new: [String]?
 }
@@ -76,7 +76,14 @@ struct Reply: Decodable {
         job = reply.job ?? job
         busy = reply.busy ?? false
         fresh = Set(reply.new ?? [])
+        if !feeds.contains(where: { $0.id == selected }) && !feeds.isEmpty { select("mixed") }
         if wasBusy && !busy { load() }
+    }
+
+    func select(_ id: String) {
+        selected = id
+        works = []
+        load()
     }
 
     func refresh() { send(["cmd": "state"]) { self.apply($0) } }
@@ -86,10 +93,11 @@ struct Reply: Decodable {
         send(["cmd": "feed", "feed": feed]) { if feed == self.selected { self.works = $0.works ?? [] } }
     }
 
-    func command(_ name: String, _ extra: [String: Any] = [:], reload: Bool = false) {
+    func command(_ name: String, _ extra: [String: Any] = [:], reload: Bool = false, then: ((Reply) -> Void)? = nil) {
         send(extra.merging(["cmd": name]) { $1 }) {
             self.apply($0)
             if reload { self.load() }
+            then?($0)
         }
     }
 
@@ -146,6 +154,10 @@ struct ContentView: View {
     @ObservedObject var store: Store
     @State private var search = ""
     @State private var removing: Work?
+    @State private var naming = false
+    @State private var newName = ""
+    @State private var problem: String?
+    @State private var deleting: Feed?
 
     var shown: [Work] {
         let found = search.isEmpty ? store.works : store.works.filter { $0.caption.localizedStandardContains(search) }
@@ -157,14 +169,17 @@ struct ContentView: View {
         NavigationSplitView {
             List(store.feeds, selection: Binding(
                 get: { Optional(store.selected) },
-                set: { if let id = $0 { store.selected = id; store.works = []; search = ""; store.load() } })) { feed in
+                set: { if let id = $0 { search = ""; store.select(id) } })) { feed in
                 HStack {
                     Text(feed.name)
                     Spacer()
                     Text("\(feed.count)").foregroundStyle(.secondary)
                 }
                 .tag(feed.id)
-                .contextMenu { Button("Copy Link") { copy(feed.link) } }
+                .contextMenu {
+                    Button("Copy Link") { copy(feed.link) }
+                    if feed.custom { Button("Delete Feed…", role: .destructive) { deleting = feed } }
+                }
             }
             .navigationSplitViewColumnWidth(min: 200, ideal: 240)
             .safeAreaInset(edge: .bottom) {
@@ -192,6 +207,14 @@ struct ContentView: View {
             .navigationTitle(feed.map { "\($0.name) (\($0.count))" } ?? "Artwork Feeds")
             .searchable(text: $search, prompt: "Titles and artists")
             .toolbar {
+                if !search.isEmpty && !shown.isEmpty {
+                    Button("Save Results as Feed") {
+                        newName = search
+                        naming = true
+                    }
+                    .labelStyle(.titleOnly)
+                    .help("Make a new feed from these \(shown.count) works")
+                }
                 if let feed, feed.target > 0 {
                     Button("Add More from Museums", systemImage: "plus") { store.command("topup", ["feed": feed.id]) }
                         .disabled(store.busy || feed.count >= feed.target)
@@ -210,6 +233,22 @@ struct ContentView: View {
                 store.command("remove", ["url": work.url])
             }
         } message: { Text($0.caption) }
+        .alert("Save \(shown.count) works as a new feed", isPresented: $naming) {
+            TextField("Feed name", text: $newName)
+            Button("Save") {
+                store.command("new_feed", ["name": newName, "urls": shown.map(\.url)]) { reply in
+                    if let id = reply.created { search = ""; store.select(id) }
+                    problem = reply.problem
+                }
+            }
+            Button("Cancel", role: .cancel) {}
+        }
+        .alert("Feed not saved", isPresented: Binding(get: { problem != nil }, set: { if !$0 { problem = nil } })) {
+        } message: { Text(problem ?? "") }
+        .confirmationDialog("Delete this feed?", isPresented: Binding(
+            get: { deleting != nil }, set: { if !$0 { deleting = nil } }), presenting: deleting) { feed in
+            Button("Delete", role: .destructive) { store.command("delete_feed", ["feed": feed.id]) }
+        } message: { Text("\($0.name) will be removed from GitHub. The paintings stay in your other feeds.") }
         .frame(minWidth: 800, minHeight: 550)
     }
 

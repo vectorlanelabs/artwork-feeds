@@ -38,6 +38,20 @@ status = {"sync": "Starting…", "job": ""}
 timer = None
 
 
+def custom_feeds():
+    """Feeds made from searches: any other CSV in the folder."""
+    return sorted(p.stem for p in ROOT.glob("*.csv") if p.stem not in NAMES)
+
+
+def lists():
+    """Feeds that are plain lists, not built from the catalog."""
+    return ["wallside", "vangogh", *custom_feeds(), "favorites"]
+
+
+def title(name):
+    return NAMES.get(name) or name.replace("-", " ").capitalize()
+
+
 # ------------------------------------------------------------------ files
 def rows(path):
     if not path.exists():
@@ -103,7 +117,7 @@ def works(name):
 def set_favorite(url, on):
     with files:
         entries = rows(ROOT / "favorites.csv")
-        known = {r["url"]: r["description"] for n in ("mixed", "wallside", "vangogh", "favorites")
+        known = {r["url"]: r["description"] for n in ("mixed", *lists())
                  for r in rows(ROOT / f"{n}.csv")}
         have = any(r["url"] == url for r in entries)
         if on and not have and url in known:
@@ -119,15 +133,36 @@ def remove(url):
     with files:
         catalog = rows(CATALOG)
         key = work_id(url, catalog)
-        caption = next((r["description"] for n in ("mixed", "wallside", "vangogh", "favorites")
+        caption = next((r["description"] for n in ("mixed", *lists())
                         for r in rows(ROOT / f"{n}.csv") if r["url"] == url), "")
         with open(EXCLUDE, "a", encoding="utf-8") as f:
             f.write(f"{key}  # {' '.join(caption.split())}\n")
         write_museum_feeds([r for r in catalog if r["image_url"] != url])
-        for name in ("favorites", "wallside", "vangogh"):
+        for name in lists():
             if (ROOT / f"{name}.csv").exists():
                 write_list(name, [r for r in rows(ROOT / f"{name}.csv") if r["url"] != url])
     note(f"removed {caption[:60]}")
+
+
+def new_feed(name, urls):
+    """Save the given works as their own feed. Returns its id."""
+    slug = re.sub(r"[^a-z0-9]+", "-", build.plain(name)).strip("-")
+    if not slug:
+        raise ValueError("Give the feed a name with some letters or numbers.")
+    with files:
+        if slug in NAMES or (ROOT / f"{slug}.csv").exists():
+            raise ValueError(f"There is already a feed called {title(slug)}.")
+        known = {r["url"]: r["description"] for n in ("mixed", *lists()) for r in rows(ROOT / f"{n}.csv")}
+        write_list(slug, [{"url": u, "description": known[u]} for u in dict.fromkeys(urls) if u in known])
+    note(f"new feed {slug}")
+    return slug
+
+
+def delete_feed(name):
+    if name in custom_feeds():
+        with files:
+            (ROOT / f"{name}.csv").unlink()
+        note(f"deleted feed {name}")
 
 
 # ------------------------------------------------------------------ git
@@ -141,7 +176,8 @@ def git(*args, check=True):
 
 def data_paths():
     paths = [p.name for p in ROOT.glob("*.csv")] + ["data/catalog.csv", "scripts/exclude.txt"]
-    return [p for p in paths if (ROOT / p).exists()]
+    deleted = git("ls-files", "--deleted", "--", "*.csv").splitlines()
+    return [p for p in paths if (ROOT / p).exists()] + deleted
 
 
 def push():
@@ -241,9 +277,9 @@ def state():
     remote = git("remote", "get-url", "origin")
     found = re.search(r"github\.com[:/](.+?)(\.git)?/?$", remote)
     feeds = []
-    for name in NAMES:
+    for name in [*NAMES, *custom_feeds()]:
         if (ROOT / f"{name}.csv").exists():
-            feeds.append({"id": name, "name": NAMES[name], "count": len(rows(ROOT / f"{name}.csv")),
+            feeds.append({"id": name, "name": title(name), "custom": name not in NAMES, "count": len(rows(ROOT / f"{name}.csv")),
                           "link": f"https://raw.githubusercontent.com/{found[1]}/main/{name}.csv" if found else "",
                           "target": build.TARGETS.get(name, 0)})
     return {"feeds": feeds, **status}
@@ -251,9 +287,17 @@ def state():
 
 def handle(request):
     cmd = request["cmd"]
-    if cmd == "feed" and request["feed"] in NAMES:
+    if cmd == "feed" and request["feed"] in [*NAMES, *custom_feeds()]:
         return {"works": works(request["feed"])}
-    if cmd == "favorite":
+    if cmd == "new_feed":
+        try:
+            created = new_feed(request["name"], request["urls"])
+            return {**state(), "created": created}  # list the feeds after it exists
+        except ValueError as e:
+            return {**state(), "problem": str(e)}
+    if cmd == "delete_feed":
+        delete_feed(request["feed"])
+    elif cmd == "favorite":
         set_favorite(request["url"], request["on"])
     elif cmd == "remove":
         remove(request["url"])

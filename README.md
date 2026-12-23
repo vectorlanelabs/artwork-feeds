@@ -80,7 +80,8 @@ Then open **Artwork Feeds** from `~/Applications` or Spotlight. It lists every f
 with its link. Star a work to add it to favorites, or use the bin button to remove
 it from every feed. **Add More from Museums** refills a feed that has had works
 removed; new ones are outlined in green. They are published straight away, so look
-through them. Changes are committed and pushed a few seconds after you make them,
+through them. To make your own feed, search, then press **Save Results as Feed**;
+right-click one of your feeds to delete it. Changes are committed and pushed a few seconds after you make them,
 and **Undo Last Change** reverses the latest one. Double-click a picture to see it
 full size.
 
