@@ -63,3 +63,31 @@ cleveland:153776  # mounted fan, photographed object or multi-panel composite
 met:435741  # mount, frame, colour bar or cut-out corners
 met:437826  # near-duplicate of another version of the same composition
 cleveland:399966
+aic:13487
+cleveland:118159
+cleveland:125949
+met:437535
+met:437827
+nga:33253
+nga:43716
+aic:4089
+cleveland:108555
+cleveland:125950
+cleveland:138464
+met:436002
+met:436708
+met:437306
+met:437525
+met:438013
+nga:1223
+nga:32679
+nga:32680
+nga:35093
+nga:39758
+nga:41693
+nga:46026
+nga:54130
+nga:71349
+aic:16488
+met:435813
+nga:46624

@@ -4,16 +4,16 @@ Free, ad-free, public-domain artwork feeds for the
 [Aerial Views](https://github.com/theothernt/AerialViews) Android TV screensaver,
 turning a television into a digital art display.
 
-Christian religious art is deliberately left out of every feed.
+Christian religious art and obvious nudity are deliberately left out of every feed.
 
 ## Feeds
 
 | Feed | Works | URL |
 |---|---|---|
-| Everything, deduplicated | 649 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/mixed.csv` |
+| Everything, deduplicated | 621 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/mixed.csv` |
 | Classical landscapes (1500–1900) | 200 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/landscapes.csv` |
-| Impressionism and its circle | 200 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/impressionism.csv` |
-| Notable paintings across movements | 200 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/masterpieces.csv` |
+| Impressionism and its circle | 197 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/impressionism.csv` |
+| Notable paintings across movements | 174 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/masterpieces.csv` |
 | Japanese paintings and prints | 99 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/japanese.csv` |
 | Winter and snow | 43 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/winter.csv` |
 
@@ -46,7 +46,8 @@ Recommended for paintings, under the appearance settings:
   top margins with Fit.
 - **Some edges show.** Japanese prints keep their paper margins, and some museum
   photographs have a thin dark edge around the canvas.
-- **Some works contain nudity** (mythological scenes and nudes).
+- **Obvious nudity has been removed by hand.** Small or partly draped figures
+  remain in a few paintings.
 - Images stay on the museums' servers. A museum could move or block them.
 - The Met's API began refusing requests partway through sourcing, so fewer of its
   works were considered than planned.
