@@ -1,34 +1,28 @@
 #!/usr/bin/env python3
-"""Local app for managing the feeds. Changes are saved, committed and pushed for you.
+"""Backend and installer for the Artwork Feeds Mac app (the window is app.swift).
 
-    python3 scripts/app.py            # run it (opens your browser)
-    python3 scripts/app.py --install  # make "Artwork Feeds.app" in ~/Applications
+    python3 scripts/app.py --install  # build "Artwork Feeds.app" in ~/Applications
 
-It listens on 127.0.0.1 only.
+The app runs this file and talks to it in JSON, one line per request and reply.
+Changes are saved, committed and pushed for you.
 """
 import csv
 import io
 import json
 import os
 import pathlib
+import platform
 import plistlib
 import re
-import secrets
-import shlex
+import shutil
 import subprocess
 import sys
 import threading
-import urllib.request
-import webbrowser
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 import build
 from review import thumb
 
 ROOT = build.ROOT
-PORT = int(os.environ.get("ARTWORK_PORT", 8737))
-HOST = f"127.0.0.1:{PORT}"
-TOKEN = secrets.token_urlsafe(16)
 CATALOG = ROOT / "data" / "catalog.csv"
 EXCLUDE = ROOT / "scripts" / "exclude.txt"
 NAMES = {"mixed": "Everything", "favorites": "Favorites", "wallside": "Wallside",
@@ -218,7 +212,7 @@ def top_up(name):
     try:
         if not (build.CACHE / "candidates.json").exists():
             status["job"] = "Downloading the museum lists (this can take a long time)…"
-            subprocess.run([sys.executable, str(ROOT / "scripts" / "fetch.py")], check=True)
+            subprocess.run([sys.executable, str(ROOT / "scripts" / "fetch.py")], check=True, stdout=sys.stderr)
         status["job"] = f"Looking for more works for {NAMES[name]}…"
         candidates = json.loads((build.CACHE / "candidates.json").read_text())
         excluded = {line.split("#")[0].strip() for line in EXCLUDE.read_text(encoding="utf-8").splitlines()}
@@ -242,7 +236,7 @@ def top_up(name):
         status["busy"] = False
 
 
-# ------------------------------------------------------------------ web
+# ------------------------------------------------------------------ app
 def state():
     remote = git("remote", "get-url", "origin")
     found = re.search(r"github\.com[:/](.+?)(\.git)?/?$", remote)
@@ -255,96 +249,56 @@ def state():
     return {"feeds": feeds, **status}
 
 
-class Handler(BaseHTTPRequestHandler):
-    def reply(self, body, kind="application/json", code=200):
-        data = body.encode() if isinstance(body, str) else json.dumps(body).encode()
-        self.send_response(code)
-        self.send_header("Content-Type", kind + "; charset=utf-8")
-        self.send_header("Content-Length", str(len(data)))
-        self.send_header("Cache-Control", "no-store")
-        self.end_headers()
-        self.wfile.write(data)
+def handle(request):
+    cmd = request["cmd"]
+    if cmd == "feed" and request["feed"] in NAMES:
+        return {"works": works(request["feed"])}
+    if cmd == "favorite":
+        set_favorite(request["url"], request["on"])
+    elif cmd == "remove":
+        remove(request["url"])
+    elif cmd == "topup" and request["feed"] in build.TARGETS and not status.get("busy"):
+        status.update(busy=True, new=[])
+        threading.Thread(target=top_up, args=(request["feed"],)).start()
+    elif cmd == "sync":
+        sync()
+    elif cmd == "undo":
+        undo()
+    return state()
 
-    def do_GET(self):
-        if self.headers.get("Host") != HOST:
-            return self.reply("forbidden", "text/plain", 403)
-        if self.path == "/":
-            page = (ROOT / "scripts" / "app.html").read_text(encoding="utf-8")
-            return self.reply(page.replace("__TOKEN__", TOKEN), "text/html")
-        if self.path == "/api/ping":
-            return self.reply("artwork-feeds", "text/plain")
-        if self.path == "/api/state":
-            return self.reply(state())
-        name = self.path.removeprefix("/api/feed/")
-        if name in NAMES:
-            return self.reply(works(name))
-        self.reply("not found", "text/plain", 404)
 
-    def do_POST(self):
-        # the token stops other web pages from driving the app
-        if self.headers.get("Host") != HOST or self.headers.get("X-Token") != TOKEN:
-            return self.reply("forbidden", "text/plain", 403)
-        data = json.loads(self.rfile.read(int(self.headers.get("Content-Length") or 0)) or "{}")
+def serve():
+    replies, sys.stdout = sys.stdout, sys.stderr  # progress messages must not mix with replies
+    threading.Thread(target=start_up).start()
+    for line in sys.stdin:
+        request = json.loads(line)
         try:
-            if self.path == "/api/favorite":
-                set_favorite(data["url"], data["on"])
-            elif self.path == "/api/remove":
-                remove(data["url"])
-            elif self.path == "/api/topup" and data["feed"] in build.TARGETS and not status.get("busy"):
-                status.update(busy=True, new=[])
-                threading.Thread(target=top_up, args=(data["feed"],)).start()
-            elif self.path == "/api/sync":
-                sync()
-            elif self.path == "/api/undo":
-                undo()
-            elif self.path == "/api/quit":
-                if timer:
-                    timer.cancel()
-                sync()
-                threading.Thread(target=self.server.shutdown).start()
-        except Exception as e:
+            answer = handle(request)
+        except Exception as e:  # shown in the app
             status["sync"] = f"Something went wrong: {e}"
-        self.reply(state())
-
-    def log_message(self, *args):
-        pass
+            answer = state()
+        print(json.dumps({**answer, "id": request["id"]}), file=replies, flush=True)
+    # the app has closed: publish whatever is still waiting
+    if timer:
+        timer.cancel()
+    sync()
 
 
 def install():
-    app = pathlib.Path.home() / "Applications" / "Artwork Feeds.app" / "Contents"
-    (app / "MacOS").mkdir(parents=True, exist_ok=True)
-    (app / "Info.plist").write_bytes(plistlib.dumps({
+    app = pathlib.Path.home() / "Applications" / "Artwork Feeds.app"
+    shutil.rmtree(app, ignore_errors=True)
+    (app / "Contents" / "MacOS").mkdir(parents=True)
+    # without a target the compiler may build for a newer macOS than this one
+    subprocess.run(["swiftc", "-O", "-parse-as-library", "-target", f"{platform.machine()}-apple-macosx14.0", str(ROOT / "scripts" / "app.swift"),
+                    "-o", str(app / "Contents" / "MacOS" / "ArtworkFeeds")], check=True)
+    (app / "Contents" / "Info.plist").write_bytes(plistlib.dumps({
         "CFBundleName": "Artwork Feeds", "CFBundleIdentifier": "local.artwork-feeds",
-        "CFBundleExecutable": "run", "CFBundlePackageType": "APPL", "LSUIElement": True}))
-    run = app / "MacOS" / "run"
-    # apps started from Finder get a minimal PATH, so keep the one that works now
-    # The launcher must exit at once: macOS cannot "reopen" a running shell script, and
-    # reports the app as not open. The server carries on in the background.
-    run.write_text(f"""#!/bin/sh
-export PATH={shlex.quote(os.environ["PATH"])}
-mkdir -p "$HOME/Library/Logs"
-nohup {shlex.quote(sys.executable)} {shlex.quote(str(ROOT / "scripts" / "app.py"))} >>"$HOME/Library/Logs/artwork-feeds.log" 2>&1 &
-""")
-    run.chmod(0o755)
-    print("Installed", app.parent)
-
-
-def main():
-    if "--install" in sys.argv:
-        return install()
-    url = f"http://{HOST}/"
-    try:
-        server = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
-    except OSError:
-        with urllib.request.urlopen(url + "api/ping", timeout=5) as r:
-            if r.read() != b"artwork-feeds":
-                sys.exit(f"Port {PORT} is used by another program.")
-        return webbrowser.open(url)  # already running
-    threading.Thread(target=start_up).start()
-    if "--no-browser" not in sys.argv:
-        webbrowser.open(url)
-    server.serve_forever()
+        "CFBundleExecutable": "ArtworkFeeds", "CFBundlePackageType": "APPL", "NSHighResolutionCapable": True,
+        # apps started from Finder get a minimal PATH, so keep the one that works now
+        "Python": sys.executable, "Script": str(ROOT / "scripts" / "app.py"), "Path": os.environ["PATH"]}))
+    subprocess.run(["codesign", "--force", "--sign", "-", str(app)], check=True)
+    print("Installed", app)
 
 
 if __name__ == "__main__":
-    main()
+    install() if "--install" in sys.argv else serve()

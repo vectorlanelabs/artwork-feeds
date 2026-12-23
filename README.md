@@ -69,22 +69,21 @@ Recommended for paintings, under the appearance settings:
 
 ## Manage the feeds with the app (macOS)
 
-Set it up once:
+Set it up once (needs Apple's Command Line Tools):
 
 ```bash
 python3 scripts/app.py --install
 ```
 
-Then open **Artwork Feeds** from `~/Applications` or Spotlight. It opens in your
-browser and runs only on your computer. It lists every feed with its link. Star a
-work to add it to favorites, or press ✕ to remove it from every feed. **Add more
-from museums** refills a feed that has had works removed; new ones are outlined in
-green. They are published straight away, so look through them. Changes are
-committed and pushed a few seconds after you make them, and **Undo last change**
-reverses the latest one.
+Then open **Artwork Feeds** from `~/Applications` or Spotlight. It lists every feed
+with its link. Star a work to add it to favorites, or use the bin button to remove
+it from every feed. **Add More from Museums** refills a feed that has had works
+removed; new ones are outlined in green. They are published straight away, so look
+through them. Changes are committed and pushed a few seconds after you make them,
+and **Undo Last Change** reverses the latest one. Double-click a picture to see it
+full size.
 
-The app keeps running after you close the tab. Use **Quit** to stop it. If you move
-this folder, run the install command again.
+If you move this folder, or change the app's code, run the install command again.
 
 The commands below do the same jobs without the app.
 
