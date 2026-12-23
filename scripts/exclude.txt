@@ -1,0 +1,65 @@
+# Works left out after visual review. 'source:id' applies to every feed; 'feed/source:id' to one.
+cleveland:173180  # Christian religious subject
+nga:119005  # Christian religious subject
+nga:166439  # Christian religious subject
+nga:166438  # Christian religious subject
+aic:16362  # Christian religious subject
+cleveland:95264  # Christian religious subject
+met:437414  # Christian religious subject
+nga:52452  # Christian religious subject
+aic:11272  # mounted fan, photographed object or multi-panel composite
+cleveland:152435  # mounted fan, photographed object or multi-panel composite
+cleveland:152851  # mounted fan, photographed object or multi-panel composite
+cleveland:399967  # mounted fan, photographed object or multi-panel composite
+cleveland:152451  # mounted fan, photographed object or multi-panel composite
+cleveland:148839  # mounted fan, photographed object or multi-panel composite
+cleveland:148538  # mounted fan, photographed object or multi-panel composite
+cleveland:86124  # mounted fan, photographed object or multi-panel composite
+cleveland:136757  # mounted fan, photographed object or multi-panel composite
+cleveland:147450  # mounted fan, photographed object or multi-panel composite
+cleveland:156864  # mounted fan, photographed object or multi-panel composite
+cleveland:156308  # mounted fan, photographed object or multi-panel composite
+cleveland:448457  # mounted fan, photographed object or multi-panel composite
+cleveland:155064  # mounted fan, photographed object or multi-panel composite
+cleveland:161326  # mounted fan, photographed object or multi-panel composite
+cleveland:86125  # mounted fan, photographed object or multi-panel composite
+cleveland:448456  # mounted fan, photographed object or multi-panel composite
+cleveland:151007  # faded, degraded or nearly blank
+cleveland:156790  # faded, degraded or nearly blank
+cleveland:86104  # faded, degraded or nearly blank
+cleveland:140158  # faded, degraded or nearly blank
+cleveland:153664  # faded, degraded or nearly blank
+cleveland:120223  # duplicate impression
+cleveland:95377  # duplicate impression
+nga:50444  # mount, frame, colour bar or cut-out corners
+nga:50437  # mount, frame, colour bar or cut-out corners
+nga:50653  # mount, frame, colour bar or cut-out corners
+nga:50477  # mount, frame, colour bar or cut-out corners
+nga:177779  # mount, frame, colour bar or cut-out corners
+met:438117  # mount, frame, colour bar or cut-out corners
+met:438102  # mount, frame, colour bar or cut-out corners
+nga:46189  # mount, frame, colour bar or cut-out corners
+nga:46036  # mount, frame, colour bar or cut-out corners
+met:435702  # mount, frame, colour bar or cut-out corners
+aic:110507  # not suited to a landscape screen
+winter/aic:64818  # not a winter scene
+landscapes/met:435963  # not a landscape
+landscapes/aic:110663  # not a landscape
+landscapes/aic:16488  # not a landscape
+landscapes/aic:120154  # not a landscape
+aic:77331  # duplicate impression
+aic:25613  # duplicate impression
+aic:10936  # duplicate impression
+aic:18268  # duplicate impression
+cleveland:152250  # text page or blank album leaf
+cleveland:448458  # text page or blank album leaf
+cleveland:146384  # text page or blank album leaf
+cleveland:140157  # faded, degraded or nearly blank
+met:435740  # mount, frame, colour bar or cut-out corners
+met:438105  # mount, frame, colour bar or cut-out corners
+cleveland:448459  # text page or blank album leaf
+cleveland:144292  # mounted fan, photographed object or multi-panel composite
+cleveland:153776  # mounted fan, photographed object or multi-panel composite
+met:435741  # mount, frame, colour bar or cut-out corners
+met:437826  # near-duplicate of another version of the same composition
+cleveland:399966

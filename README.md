@@ -1,2 +1,84 @@
 # artwork-feeds
-Curated public-domain artwork feeds for Aerial Views and digital art displays.
+
+Free, ad-free, public-domain artwork feeds for the
+[Aerial Views](https://github.com/theothernt/AerialViews) Android TV screensaver,
+turning a television into a digital art display.
+
+Christian religious art is deliberately left out of every feed.
+
+## Feeds
+
+| Feed | Works | URL |
+|---|---|---|
+| Everything, deduplicated | 649 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/mixed.csv` |
+| Classical landscapes (1500–1900) | 200 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/landscapes.csv` |
+| Impressionism and its circle | 200 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/impressionism.csv` |
+| Notable paintings across movements | 200 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/masterpieces.csv` |
+| Japanese paintings and prints | 99 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/japanese.csv` |
+| Winter and snow | 43 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/winter.csv` |
+
+## Set up Aerial Views
+
+Use Aerial Views **1.8.6 or newer**. Older versions cannot read the quoted Art
+Institute of Chicago links and silently skip those works.
+
+1. Open Aerial Views settings, then **Sources → Custom feeds**.
+2. Turn on **Use custom feeds**.
+3. Select **Feed URLs** and enter one URL from the table. To use several, separate
+   them with commas. `mixed.csv` already contains all the others, so use it alone.
+4. Wait for the "Validation successful" message with the photo count.
+
+Recommended for paintings, under the appearance settings:
+
+- **Landscape Photo scaling: Fit.** The app's default crops the image to fill the
+  screen, which cuts off parts of a painting. With Fit, the background blur fills
+  the empty space.
+- Captions come from the **Description** metadata field, which the default photo
+  overlay includes.
+
+## Limitations
+
+- **Winter has 43 works, not 100.** These are the snow and winter paintings that
+  passed the filters and review in the four sources.
+- **Resolution varies.** Only some images are 3840 pixels wide or more. Art
+  Institute of Chicago images are limited to 1686 pixels wide.
+- **Shapes vary.** Images are roughly landscape but not 16:9, so expect side or
+  top margins with Fit.
+- **Some edges show.** Japanese prints keep their paper margins, and some museum
+  photographs have a thin dark edge around the canvas.
+- **Some works contain nudity** (mythological scenes and nudes).
+- Images stay on the museums' servers. A museum could move or block them.
+- The Met's API began refusing requests partway through sourcing, so fewer of its
+  works were considered than planned.
+
+## Removing works you don't want
+
+```bash
+python3 scripts/review.py
+```
+
+This opens a local page of thumbnails. Click the ones to remove, press **Copy
+command**, and run it. It removes those works from every feed and records them in
+`scripts/exclude.txt`. Then commit and push. GitHub may cache the old file for
+about five minutes, and Aerial Views may need its media cache refreshed.
+
+## Regenerating
+
+Requires Python 3 and Pillow (`pip install -r requirements.txt`).
+
+```bash
+python3 scripts/fetch.py     # gather candidates from the museum APIs (cached in .cache/)
+python3 scripts/build.py     # filter, probe images, write the CSVs
+python3 scripts/validate.py  # download and decode every image
+```
+
+A rebuild fills each feed back up to its target, so review any new entries. A
+fresh fetch can also give different results, because museum data changes.
+
+## Feed format
+
+`url,description` header, then one work per line, description quoted. This matches
+Aerial Views' CSV parser: it accepts a line only if the URL path ends in a
+supported image extension, and shows the description as the caption.
+
+Licensing and attribution: see [SOURCES.md](SOURCES.md).
