@@ -10,10 +10,11 @@ Christian religious art and obvious nudity are deliberately left out of every fe
 
 | Feed | Works | URL |
 |---|---|---|
-| Everything, deduplicated | 621 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/mixed.csv` |
+| Everything, deduplicated | 691 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/mixed.csv` |
 | Classical landscapes (1500–1900) | 200 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/landscapes.csv` |
 | Impressionism and its circle | 197 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/impressionism.csv` |
 | Notable paintings across movements | 174 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/masterpieces.csv` |
+| Seascapes and ships | 126 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/seascapes.csv` |
 | Japanese paintings and prints | 99 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/japanese.csv` |
 | Winter and snow | 43 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/winter.csv` |
 
@@ -72,6 +73,9 @@ python3 scripts/fetch.py     # gather candidates from the museum APIs (cached in
 python3 scripts/build.py     # filter, probe images, write the CSVs
 python3 scripts/validate.py  # download and decode every image
 ```
+
+`build.py seascapes` (or another feed name) rebuilds just that feed and adds to
+`mixed.csv`, leaving the others as they are.
 
 A rebuild fills each feed back up to its target, so review any new entries. A
 fresh fetch can also give different results, because museum data changes.

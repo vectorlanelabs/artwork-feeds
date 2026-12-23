@@ -11,6 +11,7 @@ import io
 import json
 import pathlib
 import re
+import sys
 import threading
 import time
 import unicodedata
@@ -21,7 +22,8 @@ from PIL import Image
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".cache"
 APP_UA = "okhttp/5.5.1"  # Aerial Views loads images with OkHttp's default agent
-TARGETS = {"japanese": 100, "winter": 100, "impressionism": 200, "landscapes": 200, "masterpieces": 200}
+TARGETS = {"japanese": 100, "winter": 100, "impressionism": 200, "landscapes": 200, "masterpieces": 200,
+           "seascapes": 150}
 MIN_LONG_SIDE = 2000  # pixels actually served (AIC caps public downloads at 1686)
 MAX_BYTES = 15_000_000
 Image.MAX_IMAGE_PIXELS = None
@@ -77,6 +79,9 @@ SCENE = re.compile(r"\b(landscape|view|river|valley|mountains?|mount|lake|coast|
                    r"ruins|canal|lagoon|venice|rome|beach|cliffs?|marsh|pond|autumn|summer|spring)\b", re.I)
 NOT_SCENE = re.compile(r"\b(portrait|madonna|virgin|saint|st\.|christ|study|sketch|still life|head of|"
                        r"self|mrs\.?|mr\.|miss|madame|monsieur|lady|family|nude|bather)\b", re.I)
+SEA = re.compile(r"\b(sea(s|scape|coast|shore)?|marine|ocean|coast(al)?|beach|surf|waves?|harbou?r|"
+                 r"ships?|boats?|sail(s|ing|boats?)?|shipwreck|fishing|lighthouse|cliffs?|tide|bay|regatta|jetty)\b", re.I)
+NOT_SEA = re.compile(r"\b(still life|portrait|river|pond|lake|canal|bathers?|nude)\b", re.I)
 NOT_DISPLAY = re.compile(r"\b(fragment|verso|album|leaf from|fan|manuscript|frontispiece|title page|"
                          r"sketchbook|study for|sketch for|copy after|from flowers and grasses|calligraphy)\b", re.I)
 
@@ -136,6 +141,8 @@ def score(c, collection):
         s += 2 * bool(WINTER.search(c["title"])) + artist_value(c, MASTERS) / 3
     elif collection == "landscapes":
         s += 3 * any(m in plain(c["artist"]) for m in LANDSCAPE_MASTERS)
+    elif collection == "seascapes":
+        s += 2 * bool(SEA.search(c["title"])) + artist_value(c, MASTERS) / 3
     elif collection == "masterpieces":
         s += 2 * artist_value(c, MASTERS)
     else:
@@ -160,6 +167,10 @@ def eligible(c, collection):
     if collection == "winter":
         snowy = WINTER.search(title) or re.search(r"\b(snow|winter)\b", tags)
         return c["kind"] == "painting" and bool(snowy) and not re.search(r"\bportrait\b", title, re.I)
+    if collection == "seascapes":
+        marine = SEA.search(title) or re.search(r"\b(marine|seascape)\b", tags)
+        return (c["kind"] == "painting" and bool(marine) and not NOT_SEA.search(title)
+                and "still life" not in tags and year <= 1930)
     if c["kind"] != "painting" or is_japanese(c):
         return False
     if collection == "impressionism":
@@ -185,6 +196,8 @@ def artist_cap(c, collection):
         return 8
     if collection == "landscapes":
         return 7
+    if collection == "seascapes":
+        return 12
     return {5: 7, 4: 5, 3: 3}.get(artist_value(c, MASTERS), 2)
 
 
@@ -299,12 +312,36 @@ def write_feed(name, works):
             f.write(f'{url},"{caption(c).replace(chr(34), chr(34) * 2)}"\n')
 
 
+def add_feed(name, cands, excluded):
+    """Build one feed and append it to the catalog and mixed.csv, leaving other feeds as they are."""
+    catalog = ROOT / "data" / "catalog.csv"
+    with open(catalog, encoding="utf-8", newline="") as f:
+        header, *rows = [r for r in csv.reader(f)]
+    rows = [r for r in rows if r[0] != name]
+    works = select(cands, name, excluded)
+    write_feed(name, works)
+    seen = {r[5] for r in rows} | {r[1] for r in rows}
+    with open(ROOT / "mixed.csv", "a", encoding="utf-8", newline="") as f:
+        for c in works:
+            if c["url"] not in seen and caption(c) not in seen:
+                url = f'"{c["url"]}"' if "," in c["url"] else c["url"]
+                f.write(f'{url},"{caption(c).replace(chr(34), chr(34) * 2)}"\n')
+    rows += [[name, caption(c), c["source"], c["id"], c["page"], c["url"], c["w"], c["h"],
+              "CC0 / public domain"] for c in works]
+    with open(catalog, "w", encoding="utf-8", newline="") as f:
+        csv.writer(f, lineterminator="\n").writerows([header, *rows])
+
+
 def main():
     cands = json.loads((CACHE / "candidates.json").read_text())
     ex_file = ROOT / "scripts" / "exclude.txt"
     excluded = set()
     if ex_file.exists():
         excluded = {ln.split("#")[0].strip() for ln in ex_file.read_text().splitlines()} - {""}
+    if sys.argv[1:]:
+        for name in sys.argv[1:]:
+            add_feed(name, cands, excluded)
+        return
     feeds = {name: select(cands, name, excluded) for name in TARGETS}
 
     mixed, keys, urls = [], set(), set()

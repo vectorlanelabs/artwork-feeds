@@ -91,3 +91,20 @@ nga:71349
 aic:16488
 met:435813
 nga:46624
+met:435963  # nudity
+cleveland:150023  # nudity
+aic:100476  # nudity
+seascapes/aic:109314  # not a seascape, or mounted sketch
+seascapes/met:436951  # not a seascape, or mounted sketch
+seascapes/cleveland:173688  # not a seascape, or mounted sketch
+seascapes/nga:391  # not a seascape, or mounted sketch
+seascapes/nga:50631  # not a seascape, or mounted sketch
+seascapes/nga:50645  # not a seascape, or mounted sketch
+seascapes/nga:50588  # not a seascape, or mounted sketch
+seascapes/nga:50589  # not a seascape, or mounted sketch
+seascapes/nga:50592  # not a seascape, or mounted sketch
+seascapes/nga:194982  # not a seascape, or mounted sketch
+seascapes/cleveland:174043  # not a seascape, or mounted sketch
+seascapes/cleveland:136275  # not a seascape, or mounted sketch
+seascapes/aic:121377  # not a seascape, or mounted sketch
+seascapes/nga:126145  # not a seascape, or mounted sketch
