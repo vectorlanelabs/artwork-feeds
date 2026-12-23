@@ -63,12 +63,14 @@ figure.fav{outline:3px solid #fb3}figure.fav figcaption::before{content:"\\2605 
 %s
 </main><script>
 const saved=%s;
-const picked=new Set(JSON.parse(localStorage.getItem('favorites')||'null')||saved);
+// unsaved clicks are kept only while favorites.csv stays as it was when they were made
+const kept=JSON.parse(localStorage.getItem('favorites')||'{}'), base=saved.join(' ');
+const picked=new Set(kept.base===base?kept.ids:saved);
 const figures=[...document.querySelectorAll('figure')], known=new Set(figures.map(f=>f.dataset.id));
 function draw(){figures.forEach(f=>f.classList.toggle('fav',picked.has(f.dataset.id)));
 const ids=[...picked].filter(i=>known.has(i));
 cmd.value=ids.length?'python3 scripts/favorites.py '+ids.join(' '):'';n.textContent=ids.length+' picked';
-localStorage.setItem('favorites',JSON.stringify(ids))}
+localStorage.setItem('favorites',JSON.stringify({base,ids}))}
 document.addEventListener('click',e=>{const f=e.target.closest('figure');
 if(f){picked.has(f.dataset.id)?picked.delete(f.dataset.id):picked.add(f.dataset.id);draw()}
 const w=e.target.dataset.f;if(w)figures.forEach(g=>g.hidden=w==='picked'?!picked.has(g.dataset.id):
