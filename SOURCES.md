@@ -16,6 +16,11 @@ every entry, the source, object ID, museum record page, image URL and pixel size
 `wallside.csv` links to images hosted by [Wallside](https://thewallside.com). They are
 not covered by the museum terms above, and their rights have not been verified.
 
+`images/van-gogh-sunflowers.jpg` is a copy of the public-domain reproduction of Van
+Gogh's *Sunflowers* (National Gallery, London) from
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg).
+It is stored here because the TV app cannot load images from Wikimedia.
+
 Captions are built from each museum's title, artist and date fields. Where a museum
 names no artist, the caption says "Unknown artist". A long print series name is
 dropped from some titles.
