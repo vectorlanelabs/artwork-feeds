@@ -148,3 +148,4 @@ wallside:dfb57f9365b136eedaec60985d22eb1990b197df95f63bf3a9c707a24b0aa4ff.webp  
 wallside:e55bcc697eeb9bf1623905b4be2a6d0ccce45c5d4b138bc0e2f771ab5061598e.webp  # Quattro pesche su un piatto (Quatre pêches sur une assiette)
 wallside:f08763c7c9678883ba8234b8e7b6212e65a2df840c61542de5f35f65b698406b.webp  # Melograni (Grenades)
 wallside:f3d6bc3455a7899be57482d321d8fb7b973442e699dad197f83a2834a6e00b20.webp  # Iris
+nga:157929  # Seascape (Gravelines) — Georges Seurat, 1890
