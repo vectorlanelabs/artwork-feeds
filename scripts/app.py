@@ -25,7 +25,7 @@ from review import thumb
 ROOT = build.ROOT
 CATALOG = ROOT / "data" / "catalog.csv"
 EXCLUDE = ROOT / "scripts" / "exclude.txt"
-NAMES = {"mixed": "Everything", "favorites": "Favorites", "wallside": "Wallside",
+NAMES = {"mixed": "Everything", "favorites": "Favorites", "vangogh": "Van Gogh", "wallside": "Wallside",
          "landscapes": "Classical landscapes", "impressionism": "Impressionism",
          "masterpieces": "Notable paintings", "seascapes": "Seascapes and ships",
          "rijksmuseum": "Rijksmuseum", "japanese": "Japanese", "winter": "Winter and snow"}
@@ -103,7 +103,7 @@ def works(name):
 def set_favorite(url, on):
     with files:
         entries = rows(ROOT / "favorites.csv")
-        known = {r["url"]: r["description"] for n in ("mixed", "wallside", "favorites")
+        known = {r["url"]: r["description"] for n in ("mixed", "wallside", "vangogh", "favorites")
                  for r in rows(ROOT / f"{n}.csv")}
         have = any(r["url"] == url for r in entries)
         if on and not have and url in known:
@@ -119,12 +119,12 @@ def remove(url):
     with files:
         catalog = rows(CATALOG)
         key = work_id(url, catalog)
-        caption = next((r["description"] for n in ("mixed", "wallside", "favorites")
+        caption = next((r["description"] for n in ("mixed", "wallside", "vangogh", "favorites")
                         for r in rows(ROOT / f"{n}.csv") if r["url"] == url), "")
         with open(EXCLUDE, "a", encoding="utf-8") as f:
             f.write(f"{key}  # {' '.join(caption.split())}\n")
         write_museum_feeds([r for r in catalog if r["image_url"] != url])
-        for name in ("favorites", "wallside"):
+        for name in ("favorites", "wallside", "vangogh"):
             if (ROOT / f"{name}.csv").exists():
                 write_list(name, [r for r in rows(ROOT / f"{name}.csv") if r["url"] != url])
     note(f"removed {caption[:60]}")

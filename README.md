@@ -17,6 +17,7 @@ museum feeds. The Wallside feed is screened less carefully (see below).
 | Notable paintings across movements | 174 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/masterpieces.csv` |
 | Seascapes and ships | 126 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/seascapes.csv` |
 | Rijksmuseum, Amsterdam | 193 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/rijksmuseum.csv` |
+| Van Gogh | 54 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/vangogh.csv` |
 | Japanese paintings and prints | 99 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/japanese.csv` |
 | Winter and snow | 43 | `https://raw.githubusercontent.com/vectorlanelabs/artwork-feeds/main/winter.csv` |
 

@@ -33,6 +33,14 @@ def all_works():
         for r in read(ROOT / "wallside.csv"):
             key = "wallside:" + r["url"].rsplit("/", 1)[-1]
             works[key] = {"url": r["url"], "caption": r["description"], "feeds": ["wallside"]}
+    if (ROOT / "vangogh.csv").exists():
+        listed = {w["url"]: w for w in works.values()}
+        for r in read(ROOT / "vangogh.csv"):
+            if r["url"] in listed:
+                listed[r["url"]]["feeds"].append("vangogh")
+            else:
+                works["vangogh:" + r["url"].split("/iiif/")[-1].rsplit("/original/")[-1].replace(" ", "")] = {
+                    "url": r["url"], "caption": r["description"], "feeds": ["vangogh"]}
     return works
 
 
